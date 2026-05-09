@@ -1,0 +1,35 @@
+{
+  "_notes": "AnnaDarpan portal commodity-variety mappings for FSD Sabarmati depot (Sheds 2, 16, 17). Load this file at chatbot startup so Claude always knows the correct values without guessing.",
+
+  "commodities": {
+    "Wheat": {
+      "portal_name": "Wheat",
+      "varieties": ["Not Applicable"],
+      "default_variety": "Not Applicable",
+      "notes": "Wheat received via road (LRT) in non-railway siding godowns always has variety 'Not Applicable'. There is only ONE variety option — select it automatically.",
+      "stock_by_crop_year": [
+        { "crop_year": "2026-27", "variety": "Not Applicable", "specification": "MP Wheat URS LL UPTO 50" },
+        { "crop_year": "2025-26", "variety": "Not Applicable", "specification": "FAQ Wheat 2025-26" },
+        { "crop_year": "2024-25", "variety": "Not Applicable", "specification": "Wheat RMS 2024-25" }
+      ]
+    },
+    "Rice": {
+      "portal_name": "FRK Raw Rice",
+      "varieties": ["Common", "Grade A"],
+      "default_variety": null,
+      "notes": "Rice is listed as 'FRK Raw Rice' on AnnaDarpan portal. NEVER fetch without variety — portal returns empty data. If user does not specify variety, AUTO-FETCH both Common and Grade A separately and sum the results.",
+      "stock_by_crop_year": [
+        { "crop_year": "2024-25", "variety": "Common",  "specification": "FAQ - 216460" },
+        { "crop_year": "2024-25", "variety": "Grade A", "specification": "FAQ - 216461" }
+      ]
+    }
+  },
+
+  "portal_rules": [
+    "Commodity 'Wheat' → Variety is always 'Not Applicable' (only one option exists)",
+    "Commodity 'Rice' → portal name is 'FRK Raw Rice', Variety is 'Common' or 'Grade A'",
+    "For DSR/DSI/DDR reports: Wheat REQUIRES variety='Not Applicable' or the report returns no data",
+    "Rice REQUIRES variety to be set — if unspecified by user, fetch BOTH Common AND Grade A and sum results",
+    "Date range limit: DSR/DSI/DDR reports reject ranges longer than 31 days — split by month"
+  ]
+}

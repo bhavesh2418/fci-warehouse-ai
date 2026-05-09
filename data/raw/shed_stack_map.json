@@ -1,0 +1,52 @@
+{
+  "_notes": "FSD Sabarmati depot — shed and stack structure for Sheds 2, 16, 17 (non-railway siding godowns managed by shed incharge)",
+
+  "stack_card_url_pattern": "https://annadarpan.in/stackCard/ViewShed/stack/{stack_id}/{shed_number}",
+
+  "sheds": {
+    "2": {
+      "name": "Shed 2",
+      "stack_card_url": "https://annadarpan.in/stackCard/ViewShed/stack/2148/2",
+      "stack_id": 2148,
+      "compartments": ["A", "B", "C", "D"],
+      "stack_format": "#2[Compartment][NN]",
+      "examples": ["#2A01", "#2A02", "#2B01", "#2B02", "#2C01", "#2D01"]
+    },
+    "16": {
+      "name": "Shed 16",
+      "stack_card_url": "https://annadarpan.in/stackCard/ViewShed/stack/2162/16",
+      "stack_id": 2162,
+      "compartments": ["A", "B"],
+      "stack_format": "#16[Compartment][NN]",
+      "examples": ["#16A01", "#16A02", "#16B01", "#16B02"]
+    },
+    "17": {
+      "name": "Shed 17",
+      "stack_card_url": "https://annadarpan.in/stackCard/ViewShed/stack/2163/17",
+      "stack_id": 2163,
+      "compartments": ["A", "B"],
+      "stack_format": "#17[Compartment][NN]",
+      "examples": ["#17A01", "#17A02", "#17B01", "#17B02"]
+    }
+  },
+
+  "stack_numbering_convention": {
+    "format": "#[ShedNumber][Compartment][StackNumber]",
+    "parts": {
+      "ShedNumber": "2-digit or 1-digit shed number (e.g. 2, 16, 17)",
+      "Compartment": "Single letter A, B, C, D",
+      "StackNumber": "2-digit zero-padded stack number (e.g. 01, 02, 03)"
+    },
+    "example": {
+      "code": "#17A01",
+      "meaning": "Shed 17, Compartment A, Stack 1"
+    }
+  },
+
+  "portal_rules": [
+    "To view a specific shed's stack card, use: https://annadarpan.in/stackCard/ViewShed/stack/{stack_id}/{shed_number}",
+    "Shed 2 stack_id=2148, Shed 16 stack_id=2162, Shed 17 stack_id=2163",
+    "Stack codes follow format #[Shed][Compartment][NN] e.g. #17A01 = Shed 17, Compartment A, Stack 1",
+    "Shed 2 has compartments A, B, C, D. Shed 16 and Shed 17 have compartments A, B."
+  ]
+}
