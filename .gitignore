@@ -1,0 +1,38 @@
+# ── Credentials — NEVER commit ────────────────────────────────────────────────
+.env
+
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environments ────────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Streamlit ──────────────────────────────────────────────────────────────────
+streamlit.log
+streamlit_err.log
+.streamlit/secrets.toml
+
+# ── Debug / temp ───────────────────────────────────────────────────────────────
+.tmp/
+vision_debug.log
+*.log
+
+# ── RAG index — generated at runtime, do not commit ───────────────────────────
+data/rag_index/
+
+# ── Backups ────────────────────────────────────────────────────────────────────
+backup_working_*/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,8 @@
+[server]
+port = 9000
+headless = true
+runOnSave = false
+
+[browser]
+serverAddress = "localhost"
+gatherUsageStats = false
