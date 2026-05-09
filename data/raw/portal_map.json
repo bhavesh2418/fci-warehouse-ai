@@ -1,0 +1,4736 @@
+{
+  "portal": "AnnaDarpan",
+  "base_url": "https://annadarpan.in",
+  "explored_at": "2026-05-03T16:55:42.347476",
+  "user_level": "shed_incharge",
+  "depot": "FSD Sabarmati",
+  "sheds": [
+    2,
+    16,
+    17
+  ],
+  "pages": {
+    "https://annadarpan.in/home": {
+      "page_name": "Home / Analytics Dashboard",
+      "page_type": "dashboard",
+      "purpose": "Serves as the central analytics hub providing real-time overview of supply chain operations including procurement, storage, movement, and sales KPIs.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Home",
+        "Sheds and Stacks",
+        "Daily Transactions",
+        "Sales",
+        "Imports",
+        "Movement By Road",
+        "Movement By Rail",
+        "Movement by Ship",
+        "Internal Movement",
+        "Manage Stacks",
+        "Physical Verification",
+        "Priority Listing",
+        "Labour Management",
+        "Reports",
+        "Gunny Management",
+        "Ticket Management System",
+        "VLTS",
+        "HRMS",
+        "FAP",
+        "TMS",
+        "GRS"
+      ],
+      "shed_relevance": "low",
+      "data_provides": "No live operational data is currently available; the analytics dashboard with KPIs, inventory levels, trend analysis, and bottleneck identification is under development and not yet launched.",
+      "notes": "Dashboard is not yet live — page displays only a placeholder message '🚀 Dashboards will be launched soon!' with a descriptive text about future capabilities. No data, filters, tables, or visualizations are rendered. The page serves as a navigation hub via the left sidebar menu giving access to shed-relevant modules such as Sheds and Stacks, Daily Transactions, Physical Verification, and Reports. User is identified as 'BK' (Shed Incharge, FSD Sabarmati, Sheds 2/16/17). Top bar shows quick links to external subsystems: VLTS, HRMS, FAP, TMS, GRS.",
+      "url": "https://annadarpan.in/home",
+      "breadcrumb": "Home",
+      "snapshot": "explore/explore_001.png"
+    },
+    "https://annadarpan.in/stackCard/viewShed": {
+      "page_name": "Sheds Overview",
+      "page_type": "dashboard",
+      "purpose": "Displays a summary of all assigned sheds with their coverage utilization percentages, giving the Shed Incharge a quick capacity overview.",
+      "filters": [],
+      "data_columns": [
+        "Shed Number",
+        "Shed Type",
+        "Coverage Percentage"
+      ],
+      "actions": [
+        "Click Shed 2 card",
+        "Click Shed 16 card",
+        "Click Shed 17 card",
+        "Home",
+        "Sheds and Stacks",
+        "Daily Transactions",
+        "Sales",
+        "Imports",
+        "Movement By Road",
+        "Movement By Rail",
+        "Movement by Ship",
+        "Internal Movement",
+        "Manage Stacks",
+        "Physical Verification",
+        "Priority Listing",
+        "Labour Management",
+        "Reports",
+        "Gunny Management",
+        "Ticket Management System"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Live storage utilization (coverage %) for each assigned shed: Shed 2 is over-capacity at 110.13%, Shed 16 is near-full at 98.98%, and Shed 17 is at 94.64%; all three are COVERED type sheds. Shed 2 is flagged red indicating overflow/over-storage condition.",
+      "notes": "Shed 2 shows 110.13% coverage indicated by a red icon and progress bar overflow, signaling a critical over-capacity situation requiring immediate attention. Sheds 16 and 17 are shown with green icons indicating normal (high but not overflowing) utilization. No additional filters are required on this page — data loads automatically based on the logged-in user's assigned sheds. Clicking a shed card likely navigates to stack-level detail for that shed.",
+      "url": "https://annadarpan.in/stackCard/viewShed",
+      "breadcrumb": "Sheds and Stacks",
+      "snapshot": "explore/explore_002.png"
+    },
+    "https://annadarpan.in/dashboard/dailyTransactions": {
+      "page_name": "Daily Transactions Dashboard",
+      "page_type": "dashboard",
+      "purpose": "Provides a real-time summary of all daily operational transactions at the depot including truck movements, rake movements, offtake, procurement, QC, and dispatch quantities for the current day, month, and financial year.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "SUMMARY (CMR PROCURED TODAY)",
+        "SUMMARY (TRUCKS IN TRANSIT)",
+        "SUMMARY (RAKES IN TRANSIT)",
+        "SUMMARY (NO. OF TRUCK TODAY)",
+        "SUMMARY (OFFTAKE TODAY)",
+        "SUMMARY (NO OF RAKES TODAY)",
+        "SUMMARY (QC TRANSACTIONS)",
+        "SUMMARY (OTHER DEPOT TRANSACTIONS)",
+        "SUMMARY (QUANTITY DISPATCH BY ROAD)",
+        "SUMMARY (QUANTITY DISPATCH BY RAIL)"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Live count of trucks today (23 total: 13 in receipt, 10 in dispatch), offtake figures (0 today, 226 this month, 12821 current FY), CMR procured (0 today), trucks and rakes in transit with delay status, QC transaction count (0 today), other depot transactions (14 today, 19 this month, 909 FY), road dispatch quantity (0 today, 434 MT this month), and rail dispatch quantity (0 today); all directly relevant to monitoring shed-level daily inflow and outflow activity for Sheds 2, 16, and 17.",
+      "notes": "This is an aggregated depot-level dashboard; data shown reflects the entire depot (FSD Sabarmati) and is not filtered by individual shed. Shed-specific breakdowns would likely require navigating to SUMMARY links or other sub-sections. No filter selection is required for this page to load — data renders automatically on page load. The NO. OF TRUCK TODAY widget (23 trucks) is the most immediately actionable metric for a Shed Incharge monitoring daily receipt and dispatch activity.",
+      "url": "https://annadarpan.in/dashboard/dailyTransactions",
+      "breadcrumb": "Daily Transactions",
+      "snapshot": "explore/explore_003.png"
+    },
+    "https://annadarpan.in/issueTransactions/tokensList": {
+      "page_name": "Token List - Sales",
+      "page_type": "list",
+      "purpose": "View and manage sales token details for outgoing food grain transactions, tracking truck entry, loading status, and completion for a given date range.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Search By Token Number",
+          "type": "text",
+          "options": []
+        },
+        {
+          "name": "Filters",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Density",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Rows per page",
+          "type": "dropdown",
+          "options": [
+            "5"
+          ]
+        },
+        {
+          "name": "5",
+          "type": "dropdown",
+          "options": [
+            "5",
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        }
+      ],
+      "data_columns": [
+        "TOKEN NUMBER",
+        "TRUCK NUMBER",
+        "RO NUMBER",
+        "COMMODITY",
+        "VARIETY",
+        "SCHEME",
+        "SCHEME TYPE",
+        "ALLOCATION PERIOD",
+        "NO. OF BAGS",
+        "TOKEN ISSUED DATE",
+        "TOKEN STATUS",
+        "ACTIONS"
+      ],
+      "actions": [
+        "REFRESH",
+        "FILTERS",
+        "DENSITY",
+        "EXPORT",
+        "View (eye icon)",
+        "Cancel/Delete (X icon)"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Live list of sales tokens issued on a given date including truck numbers, RO numbers, commodity (Wheat), scheme (NFSA/Priority Households), allocation period (May-2026), number of bags per token (0 or 480), token issuance timestamp, and current token status (Truck Entry Allowed, Commodity Loaded, Completed); total 13 tokens exist for the selected date with 5 shown per page; allows shed incharge to monitor outgoing grain dispatch activity relevant to their depot.",
+      "notes": "Date range defaults to current date (03-05-2026); all visible records are for RO WB14001/05-2026/WC/PHH-0053 and commodity Wheat under NFSA; Token 2773 has 0 bags and status Truck Entry Allowed suggesting loading not yet started; Cancel (X) action is only available for tokens not yet completed (tokens 2771-2773); Token 2770 and 2769 show only view icon indicating completed tokens cannot be cancelled; pagination shows 1-5 of 13 total tokens.",
+      "url": "https://annadarpan.in/issueTransactions/tokensList",
+      "breadcrumb": "Sales > Token List",
+      "snapshot": "explore/explore_004.png"
+    },
+    "https://annadarpan.in/issueTransactions/loading": {
+      "page_name": "Loading - Sales",
+      "page_type": "form",
+      "purpose": "Record and initiate the loading of food grain stock against a sales token for outward dispatch from the depot.",
+      "filters": [
+        {
+          "name": "Token Selection Mode",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token",
+        "Token Number (dropdown selection)"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once a valid sales token is selected or scanned, the page is expected to display token-specific loading details such as commodity, quantity, truck/vehicle info, and stack/shed allocation — directly relevant for Shed 2/16/17 outward dispatch operations.",
+      "notes": "Page is in a blank/initial state — no data is displayed until a Token Number is selected or scanned. Two input modes are available: 'Scan Token' (likely via QR/barcode scanner) and 'Enter / Select Token' (currently selected, showing a Token Number dropdown). The Shed Incharge must first identify the correct sales token before any loading details are rendered. This is a critical daily operations page for managing physical stock outflow from assigned sheds.",
+      "url": "https://annadarpan.in/issueTransactions/loading",
+      "breadcrumb": "Sales > Token List > Loading",
+      "snapshot": "explore/explore_005.png"
+    },
+    "https://annadarpan.in/issueTransactions/editLoading": {
+      "page_name": "Edit Loading - Sales",
+      "page_type": "form",
+      "purpose": "Allows a Shed Incharge to edit an existing sales loading transaction by selecting or scanning a token number.",
+      "filters": [
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Token Input Mode",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token",
+        "Token Number (dropdown select)"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once a token is selected, this form will load the existing loading details for that sales token (likely including truck/vehicle info, commodity, quantity, stack/shed details) allowing correction or amendment of a previously recorded loading transaction.",
+      "notes": "Page is in a blank/initial state — no data is displayed until a Token Number is selected or scanned. The user must first choose input mode (Scan Token via QR/barcode, or Enter/Select Token via dropdown) and then provide a valid Token Number before any loading details are rendered for editing. This is restricted to sales issue transactions only (URL: /issueTransactions/editLoading). Shed Incharge for Sheds 2, 16, 17 would use this to correct loading entries for tokens associated with their assigned sheds.",
+      "url": "https://annadarpan.in/issueTransactions/editLoading",
+      "breadcrumb": "Sales > Token List > Edit Loading",
+      "snapshot": "explore/explore_006.png"
+    },
+    "https://annadarpan.in/issueTransactions/bookWeight": {
+      "page_name": "Book Weight - Sales",
+      "page_type": "form",
+      "purpose": "Record and book the actual weighed quantity of food grain against a sales loading token after physical weighment of the vehicle/consignment.",
+      "filters": [
+        {
+          "name": "Token Selection Method",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed yet. Once a valid sales token number is selected or scanned, the page is expected to load token-specific details such as vehicle number, commodity, loaded quantity, stack source, and allow entry of actual booked weight for outgoing sales dispatches from Sheds 2, 16, or 17.",
+      "notes": "Page is in a blank/pending state — no data renders until a Token Number is selected or scanned. Two input modes available: 'Scan Token' (likely QR/barcode scanner) and 'Enter / Select Token' (manual dropdown, currently active). Token Number field is mandatory (marked with *). This step typically follows the Loading stage in the sales workflow (Token List → Loading → Edit Loading → Book Weight). Shed Incharge must ensure only tokens linked to Sheds 2, 16, or 17 are processed.",
+      "url": "https://annadarpan.in/issueTransactions/bookWeight",
+      "breadcrumb": "Sales > Token List > Book Weight",
+      "snapshot": "explore/explore_007.png"
+    },
+    "https://annadarpan.in/issueTransactions/stackWiseWeightBreakup": {
+      "page_name": "Stack Wise Weight Break Up - Sales",
+      "page_type": "form",
+      "purpose": "Allows a Shed Incharge to view the stack-wise weight breakdown for a specific sales dispatch token, showing how grain weight was sourced across different stacks during a sales transaction.",
+      "filters": [
+        {
+          "name": "Token Input Method",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once a sales token is selected, this page will provide a breakdown of which stacks (potentially in Sheds 2, 16, or 17) contributed weight to fulfill a specific sales/issue transaction, including stack-level weight details for reconciliation and record-keeping.",
+      "notes": "Page is in a blank/pending state — no data is displayed until a Token Number is selected or scanned. The token input supports two modes: manual entry via dropdown or QR/barcode scan. Data columns are not yet visible as they only render post token selection. This is a dependent form requiring token selection as a prerequisite to load any stack-wise weight data.",
+      "url": "https://annadarpan.in/issueTransactions/stackWiseWeightBreakup",
+      "breadcrumb": "Sales > Token List > Stack Wise Weight Break Up",
+      "snapshot": "explore/explore_008.png"
+    },
+    "https://annadarpan.in/imports/stacking": {
+      "page_name": "Stacking - Imports",
+      "page_type": "form",
+      "purpose": "Record and process the stacking of imported food grain bags into designated sheds and stacks by linking to a weighment/gate token.",
+      "filters": [
+        {
+          "name": "Token Input Method",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once a valid import token is selected or scanned, the page is expected to load stacking details such as commodity, quantity, vehicle/rake reference, and allow the shed incharge to assign stack location (shed, stack number, bag count) for incoming imported food grain stock into Sheds 2, 16, or 17.",
+      "notes": "Page loads with no data by default — requires a valid Token Number to be scanned or selected before any stacking form fields or data appear. Two input modes available: 'Scan Token' (likely QR/barcode scanner) and 'Enter / Select Token' (currently selected, enables dropdown). Token Number field is mandatory (marked with *). No table or stacking data is visible until token is provided. Directly relevant to shed incharge daily import receipt and stacking operations.",
+      "url": "https://annadarpan.in/imports/stacking",
+      "breadcrumb": "Imports > Stacking",
+      "snapshot": "explore/explore_009.png"
+    },
+    "https://annadarpan.in/movementByRoad/editStacking": {
+      "page_name": "Edit Stacking - Movement By Road",
+      "page_type": "form",
+      "purpose": "Allows a shed incharge to retrieve and edit an existing stacking entry for road movement by selecting or scanning a token number.",
+      "filters": [
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Token Input Method",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token",
+        "Token Number (dropdown selection)"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed yet; page is in pre-selection state. Once a token is selected, it is expected to load stacking details (stack location, commodity, bags, weight, shed assignment) associated with that road movement token for editing.",
+      "notes": "Page requires a token number to be scanned or selected before any stacking data loads. No table or form fields are visible until token is provided. The 'Enter / Select Token' radio option is pre-selected by default. This page is directly relevant for Shed 2/16/17 as the logged-in user is a Shed Incharge who would need to correct stacking records after road movement arrivals.",
+      "url": "https://annadarpan.in/movementByRoad/editStacking",
+      "breadcrumb": "Movement By Road > Edit Stacking",
+      "snapshot": "explore/explore_010.png"
+    },
+    "https://annadarpan.in/internalMovement/createInternalMovement": {
+      "page_name": "Create Internal Movement",
+      "page_type": "form",
+      "purpose": "Allows a Shed Incharge to initiate an internal movement of food grain stock from one stack/shed to another within the same depot, capturing source location, stack details, and reason for movement.",
+      "filters": [
+        {
+          "name": "Source Shed",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Source Stack",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "CANCEL",
+        "SUBMIT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed on this page; it is a data-entry form. Once Source Shed and Source Stack are selected, the Stack Details section (Date of Formation, Bag Type, Crop Year, No. of Bags, Quantity in Qtls, Commodity, Category, Variety) is expected to auto-populate with existing stack data from the selected source. The Shed Incharge can then record Moisture and provide a Reason before submitting.",
+      "notes": "All fields marked with * (Internal movement name, Source Shed, Source Stack, Moisture, Reason) are mandatory. Stack Details fields (Date of Formation, Bag Type, Crop Year, No. of Bags, Quantity, Commodity, Category, Variety) appear to be read-only auto-filled fields that populate after Source Shed and Source Stack are selected — no data loads until those dropdowns are chosen. The logged-in user (Shed Incharge, FSD Sabarmati) will likely see only Sheds 2, 16, and 17 in the Source Shed dropdown based on their access permissions. Destination shed/stack fields are not visible in the current viewport and may exist below the fold or appear after initial selections.",
+      "url": "https://annadarpan.in/internalMovement/createInternalMovement",
+      "breadcrumb": "Internal Movement > Add Internal Movement",
+      "snapshot": "explore/explore_011.png"
+    },
+    "https://annadarpan.in/internalMovement/directStacking": {
+      "page_name": "Direct Stacking - Internal Movement",
+      "page_type": "form",
+      "purpose": "Allows a Shed Incharge to directly stack bags from an internal movement into a designated shed and stack without a separate loading step.",
+      "filters": [
+        {
+          "name": "Movement Name",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "CANCEL",
+        "SUBMIT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once a Movement Name is selected, the form auto-populates: Commodity, Variety, Shed, Stack, Crop Year, Bag Type, Available Bags, and Bags Available To Move — giving the shed incharge real-time stock and movement context for direct stacking operations in their assigned sheds (2, 16, 17).",
+      "notes": "Form is fully blank on load — all fields (Commodity, Variety, Shed, Stack, Crop Year, Bag Type, Available Bags, Bags Available To Move) are read-only display fields that populate only after a valid Movement Name is selected from the dropdown. Movement Name is the only mandatory input (marked with *). No table or list view is present; this is purely a single-record action form. Shed Incharge should only see movements relevant to Sheds 2, 16, and 17 in the Movement Name dropdown based on their access profile.",
+      "url": "https://annadarpan.in/internalMovement/directStacking",
+      "breadcrumb": "Internal Movement > Add Internal Movement > Direct Stacking",
+      "snapshot": "explore/explore_012.png"
+    },
+    "https://annadarpan.in/stackManagement/stackUpdate": {
+      "page_name": "Stack Update",
+      "page_type": "form",
+      "purpose": "Allows a Shed Incharge to update the status of a specific stack — either marking it for issue or performing a partial killing of the stack.",
+      "filters": [
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Stack",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "MARK TO ISSUE",
+        "PARTIAL KILLING"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed on this page itself; it is an action form. Once Shed and Stack are selected, the Shed Incharge can change a stack's operational status — either marking it ready for issue dispatch or recording a partial killing (which converts stack status from Issue to Receipt and logs remaining bags as Partially Killed).",
+      "notes": "Page requires mandatory selection of both Shed and Stack dropdowns before any action can be taken; Stack dropdown is greyed out until a Shed is selected. Remarks field is also mandatory. For the logged-in user (Shed Incharge, FSD Sabarmati), the Shed dropdown will likely be restricted to Sheds 2, 16, and 17. Partial Killing triggers a status change from Issue to Receipt and creates a single receipt transaction for remaining bags marked as Partially Killed — this is a significant inventory state change and should be used carefully.",
+      "url": "https://annadarpan.in/stackManagement/stackUpdate",
+      "breadcrumb": "Manage Stacks > Stack Update",
+      "snapshot": "explore/explore_013.png"
+    },
+    "https://annadarpan.in/stackManagement/stackKilling": {
+      "page_name": "Stack Killing",
+      "page_type": "form",
+      "purpose": "Record the killing (closure/decommissioning) of a stack within a shed, capturing storage loss or gain in bags and kilograms along with the reason and remarks.",
+      "filters": [
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Stack",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Reason For Storage Loss/Gain",
+          "type": "dropdown",
+          "options": [
+            "Moisture",
+            "Age",
+            "Moisture and Age",
+            "Others"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "CANCEL",
+        "SUBMIT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once Shed and Stack are selected, the form auto-populates: Commodity, Variety, Crop Year, Specification, Current No of Bags, and Current Balance (Kg) for the selected stack; the shed incharge can then enter Storage Loss/Gain in Bags and Kg to formally close/kill the stack.",
+      "notes": "No data is visible until Shed and Stack dropdowns are selected — all informational fields (Commodity, Variety, Crop Year, Specification, Current No of Bags, Current Balance Kg) are read-only and populate automatically based on selection. Required fields are: Shed, Stack, Reason For Storage Loss/Gain, and Remarks. The logged-in user is a Shed Incharge for FSD Sabarmati with access to Sheds 2, 16, and 17 — the Shed dropdown will likely be restricted to these three sheds. Stack Killing is an irreversible operational action that formally decommissions a stack and records any final storage discrepancy.",
+      "url": "https://annadarpan.in/stackManagement/stackKilling",
+      "breadcrumb": "Manage Stacks > Stack Update > Stack Killing",
+      "snapshot": "explore/explore_014.png"
+    },
+    "https://annadarpan.in/stackManagement/stackArrangement": {
+      "page_name": "Add Stack Plan",
+      "page_type": "form",
+      "purpose": "Allows a Shed Incharge to assign or record a stacking arrangement plan (bag layer configuration) for a specific stack within a shed.",
+      "filters": [
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Stack",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "12+8 (radio select)",
+        "13+9 (radio select)",
+        "Others (radio select)",
+        "CANCEL",
+        "SUBMIT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed; this is a data-entry form. Once Shed and Stack are selected, the user can define the stacking plan pattern (12+8, 13+9, or custom) for that stack, which governs how foodgrain bags are physically arranged in layers within the stack.",
+      "notes": "Stack dropdown is disabled/greyed out until a Shed is selected first. The Stack Plan radio group (12+8, 13+9, Others) represents standard FCI bag-stacking configurations — e.g. 12+8 means alternating rows of 12 and 8 bags. SUBMIT button is greyed out, indicating all required fields (Shed, Stack, Stack Plan) must be filled before submission. Shed Incharge should select from accessible Sheds 2, 16, or 17 only. No table or report data is shown on this page.",
+      "url": "https://annadarpan.in/stackManagement/stackArrangement",
+      "breadcrumb": "Manage Stacks > Stack Update > Add Stack Plan",
+      "snapshot": "explore/explore_015.png"
+    },
+    "https://annadarpan.in/stackManagement/updateDunnageMaterial": {
+      "page_name": "Update Dunnage Material",
+      "page_type": "form",
+      "purpose": "Allows a Shed Incharge to record and update dunnage material usage (type, quantity, units) for a specific stack within a shed, along with remarks.",
+      "filters": [
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Stack",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Dunnage Material Used",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Loading..."
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "CANCEL",
+        "SUBMIT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data displayed on this page; it is a data-entry form. Once submitted, it records the type and quantity of dunnage material (e.g. wooden planks, polythene sheets) used in a specific stack under Shed 2, 16, or 17 at FSD Sabarmati depot.",
+      "notes": "Stack dropdown is disabled/greyed out until a Shed is selected first — cascading dependency exists. All fields (Shed, Stack, Dunnage Material Used, Units, Quantity, Remarks) are mandatory (marked with *). No table or report data is visible on this page. The Shed Incharge will only see sheds they have access to (Sheds 2, 16, 17) in the Shed dropdown. SUBMIT button appears inactive (greyed) until all required fields are filled.",
+      "url": "https://annadarpan.in/stackManagement/updateDunnageMaterial",
+      "breadcrumb": "Manage Stacks > Stack Update > Update Dunnage Material",
+      "snapshot": "explore/explore_016.png"
+    },
+    "https://annadarpan.in/physicalVerification/PVLoading": {
+      "page_name": "PV Loading",
+      "page_type": "form",
+      "purpose": "Perform physical verification during the loading process by selecting or scanning a dispatch token to record and validate physical stock being loaded at the depot.",
+      "filters": [
+        {
+          "name": "Token Selection Mode",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is currently displayed; the page requires a valid loading token to be selected or scanned before any physical verification details, stack/shed information, commodity details, or bag counts become visible for the shed incharge to act upon.",
+      "notes": "Page is in a pre-data state — no records or tables are rendered until a Token Number is selected or scanned. Two input modes are available: barcode/QR scan or manual dropdown selection. The currently active mode is 'Enter / Select Token'. This is directly relevant to Sheds 2, 16, and 17 as any loading operation from those sheds would require physical verification via this form before dispatch is finalized. Token dropdown options are dynamically populated and none are visible at this stage.",
+      "url": "https://annadarpan.in/physicalVerification/PVLoading",
+      "breadcrumb": "Physical Verification > PV Loading",
+      "snapshot": "explore/explore_017.png"
+    },
+    "https://annadarpan.in/quality/viewPriorityListing": {
+      "page_name": "View Priority List",
+      "page_type": "list",
+      "purpose": "View the priority listing of food grain commodities by variety and month, to guide dispatch or allocation sequencing at the depot.",
+      "filters": [
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "Bajra",
+            "FRK Parboiled Rice",
+            "FRK Raw Rice",
+            "Jowar",
+            "Kutki",
+            "Maize",
+            "Paddy",
+            "Parboiled Rice",
+            "Ragi",
+            "Raw Rice",
+            "Wheat"
+          ]
+        },
+        {
+          "name": "Variety",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Pick a Month",
+          "type": "date",
+          "options": [
+            "May 2026"
+          ]
+        },
+        {
+          "name": "5",
+          "type": "dropdown",
+          "options": [
+            "5",
+            "10",
+            "20"
+          ]
+        }
+      ],
+      "data_columns": [
+        "NAME",
+        "DATE",
+        "ACTION"
+      ],
+      "actions": [
+        "VIEW PRIORITY LIST",
+        "FILTERS",
+        "DENSITY",
+        "EXPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "Priority-ordered list of commodity varieties for a selected month, indicating which stacks or lots should be prioritized for issue/dispatch; relevant to Sheds 2, 16, 17 for planning outward movement sequence.",
+      "notes": "Page currently shows 'No Data to display' (0-0 of 0 records). Both Commodity and Variety dropdowns are mandatory (marked with *) and must be selected before clicking VIEW PRIORITY LIST to load data. Variety dropdown is disabled until Commodity is selected. Default month is pre-filled as May 2026 but can be changed. Page is under the Priority Listing section of the left navigation menu.",
+      "url": "https://annadarpan.in/quality/viewPriorityListing",
+      "breadcrumb": "Priority Listing > View Priority List",
+      "snapshot": "explore/explore_018.png"
+    },
+    "https://annadarpan.in/workforceManagement/labourGangAllocation": {
+      "page_name": "Add Labour Gang Allocation",
+      "page_type": "form",
+      "purpose": "Allocate labour gangs to specific sheds and activities by specifying gang number, activity type, shed, and number of bags for a given generic commodity.",
+      "filters": [
+        {
+          "name": "Generic Name",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "5",
+          "type": "dropdown",
+          "options": [
+            "5",
+            "10",
+            "20"
+          ]
+        }
+      ],
+      "data_columns": [
+        "GANG NO",
+        "ACTIVITY",
+        "SHED",
+        "NO. OF BAGS",
+        "ACTIONS"
+      ],
+      "actions": [
+        "ADD RECORD",
+        "FILTERS",
+        "DENSITY",
+        "EXPORT",
+        "CANCEL",
+        "SUBMIT",
+        "Delete (row-level red icon)"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Allows shed incharge to assign specific labour gangs to sheds (including Shed 2, 16, or 17) for a defined activity and track how many bags each gang is allocated to handle; currently shows 1 empty/blank record row awaiting input before submission.",
+      "notes": "Page requires Generic Name dropdown selection before meaningful data entry or submission is possible; SUBMIT button is greyed out indicating form is incomplete; the single visible table row appears blank with empty dropdowns for GANG NO, ACTIVITY, and SHED, suggesting no data is pre-populated; SHED field appears greyed/disabled possibly dependent on prior selections; this is a data-entry form not a report — no live operational data is displayed until records are added and saved.",
+      "url": "https://annadarpan.in/workforceManagement/labourGangAllocation",
+      "breadcrumb": "Labour Management > Labour Gang Allocation",
+      "snapshot": "explore/explore_019.png"
+    },
+    "https://annadarpan.in/movementByRoad/tokensList": {
+      "page_name": "Movement By Road - Token List",
+      "page_type": "list",
+      "purpose": "View and manage road movement tokens (truck-based dispatch/receipt) for a selected date range at the depot.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Search By Token Number",
+          "type": "text",
+          "options": []
+        },
+        {
+          "name": "Filters",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Density",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "5",
+          "type": "dropdown",
+          "options": [
+            "5",
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        }
+      ],
+      "data_columns": [
+        "TOKEN NUMBER",
+        "TRUCK NUMBER",
+        "COMMODITY",
+        "TOKEN ISSUED DATE",
+        "TOKEN STATUS",
+        "ACTIONS"
+      ],
+      "actions": [
+        "REFRESH",
+        "FILTERS",
+        "DENSITY",
+        "EXPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "List of road movement tokens including truck numbers, commodities being moved, token issuance dates, and current token status (e.g. pending, loaded, completed) — directly relevant for tracking inbound/outbound truck movements associated with Sheds 2, 16, 17.",
+      "notes": "Page currently shows 'No Data to display' (0-0 of 0 records). Both From Date and To Date are set to 03-05-2026. Data will only load after clicking REFRESH with a valid date range. The FILTERS button may provide additional filtering options (e.g. by commodity, token status) but no dropdown options are visible in current state. EXPORT button allows downloading the token list. Rows per page defaults to 5.",
+      "url": "https://annadarpan.in/movementByRoad/tokensList",
+      "breadcrumb": "Reports > Movement By Road > Token List",
+      "snapshot": "explore/explore_101.png"
+    },
+    "https://annadarpan.in/movementByRoad/loading": {
+      "page_name": "Loading - Movement By Road",
+      "page_type": "form",
+      "purpose": "Record and process the loading of food grain stocks onto road transport vehicles by selecting or scanning a movement token.",
+      "filters": [
+        {
+          "name": "Token Selection Mode",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token",
+        "Token Number (dropdown selection)"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed until a Token Number is selected or scanned; once a token is provided, the page is expected to load loading details such as vehicle info, commodity, quantity, and shed/stack details relevant to the outbound road movement transaction for Sheds 2, 16, or 17.",
+      "notes": "Page is in an initial/empty state — no data loads until a valid Movement By Road token is selected or scanned. The Shed Incharge must first choose between scanning a token (via QR/barcode) or manually entering/selecting a token number from the dropdown. Only tokens associated with the logged-in user's assigned sheds (2, 16, 17) at FSD Sabarmati depot are likely to be accessible. This page is used for initiating or confirming outward dispatch of stocks by road.",
+      "url": "https://annadarpan.in/movementByRoad/loading",
+      "breadcrumb": "Reports > Movement By Road > Loading",
+      "snapshot": "explore/explore_102.png"
+    },
+    "https://annadarpan.in/movementByRoad/editLoading": {
+      "page_name": "Edit Loading - Movement By Road",
+      "page_type": "form",
+      "purpose": "Allows authorized users to edit an existing loading transaction under Movement By Road by selecting or scanning a token number.",
+      "filters": [
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once a token is selected, this page would provide editable details of a road movement loading transaction (likely including vehicle info, commodity, quantity, shed/stack details) associated with Sheds 2, 16, or 17 — enabling corrections to previously recorded loading entries.",
+      "notes": "Page renders no data until a Token Number is selected or scanned. Two input modes available: 'Scan Token' (barcode/QR scan) and 'Enter / Select Token' (manual dropdown, currently active). No table or form fields are visible yet — entire data section is gated behind token selection. Shed Incharge should only see tokens relevant to their authorized sheds (2, 16, 17). Edit capability implies risk of data modification; likely audit-logged.",
+      "url": "https://annadarpan.in/movementByRoad/editLoading",
+      "breadcrumb": "Reports > Movement By Road > Edit Loading",
+      "snapshot": "explore/explore_103.png"
+    },
+    "https://annadarpan.in/movementByRoad/stacking": {
+      "page_name": "Stacking - Movement By Road",
+      "page_type": "form",
+      "purpose": "Record stacking details for road movement tokens, allowing shed incharge to log incoming food grain bags being stacked into sheds after unloading from trucks.",
+      "filters": [
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Token Input Method",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data visible yet; page is in a pre-data state awaiting token selection. Once a token is entered or scanned, it is expected to load stacking form fields such as stack number, shed number, bag count, and weight details relevant to Sheds 2, 16, or 17.",
+      "notes": "Page requires a Token Number to be entered or scanned before any stacking form or data loads. Two input modes are available: 'Scan Token' (likely QR/barcode scanner) and 'Enter / Select Token' (currently selected, showing a dropdown). No table or stacking data is rendered until a valid token is provided. Shed incharge must have the road movement token number ready to proceed.",
+      "url": "https://annadarpan.in/movementByRoad/stacking",
+      "breadcrumb": "Reports > Movement By Road > Stacking",
+      "snapshot": "explore/explore_104.png"
+    },
+    "https://annadarpan.in/movementByRoad/stackWiseWeightBreakup": {
+      "page_name": "Stack Wise Weight Break Up - Movement By Road",
+      "page_type": "form",
+      "purpose": "Allows a shed incharge to view the stack-wise weight break-up details for a specific road movement token, showing how grain weight is distributed across stacks during loading/dispatch operations.",
+      "filters": [
+        {
+          "name": "Token Input Method",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once a token is selected, this page would provide stack-wise weight break-up data for road movement transactions — showing which stacks (potentially in Sheds 2, 16, 17) contributed what quantity of grain to a specific dispatch token, useful for reconciling loaded weight against stack records.",
+      "notes": "Page is in a pre-data state — no table or results are visible yet. Data will only load after a valid Token Number is selected or scanned. Two input modes available: 'Scan Token' (likely QR/barcode scan) and 'Enter / Select Token' (manual dropdown selection, currently active). The Token Number dropdown appears empty with no pre-populated options visible. Shed incharge must know or look up the relevant token number to retrieve stack-wise weight data.",
+      "url": "https://annadarpan.in/movementByRoad/stackWiseWeightBreakup",
+      "breadcrumb": "Reports > Movement By Road > Stack Wise Weight Break Up",
+      "snapshot": "explore/explore_105.png"
+    },
+    "https://annadarpan.in/movementByRail/tokensList": {
+      "page_name": "Movement By Rail - Token List",
+      "page_type": "list",
+      "purpose": "View and manage railway movement tokens issued for commodity dispatch or receipt at the depot, filtered by date range.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Search By Token Number",
+          "type": "text",
+          "options": []
+        },
+        {
+          "name": "Filters",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Density",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "5",
+          "type": "dropdown",
+          "options": [
+            "5",
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        }
+      ],
+      "data_columns": [
+        "TOKEN NUMBER",
+        "TRUCK NUMBER",
+        "COMMODITY",
+        "TOKEN ISSUED DATE",
+        "TOKEN STATUS",
+        "ACTIONS"
+      ],
+      "actions": [
+        "REFRESH",
+        "FILTERS",
+        "DENSITY",
+        "EXPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "List of rail movement tokens including token number, associated truck number, commodity type, token issuance date, and current token status; allows shed incharge to track inbound/outbound rail-based grain movements relevant to their assigned sheds.",
+      "notes": "Page currently shows 'No Data to display' with 0 records (0–0 of 0). Both From Date and To Date are set to 03-05-2026. Data may not load because the selected date is in the future, or no rail tokens exist for that date. User must ensure correct date range and click REFRESH to populate the list. Rows per page is set to 5. Rail movement is less directly tied to individual shed operations compared to road movement, hence medium relevance for Shed 2/16/17 incharge.",
+      "url": "https://annadarpan.in/movementByRail/tokensList",
+      "breadcrumb": "Reports > Movement By Rail > Token List",
+      "snapshot": "explore/explore_106.png"
+    },
+    "https://annadarpan.in/movementByRail/loading": {
+      "page_name": "Loading - Movement By Rail",
+      "page_type": "form",
+      "purpose": "Record and initiate rail wagon loading operations by selecting or scanning a token number for food grain dispatch from the depot.",
+      "filters": [
+        {
+          "name": "Token Input Method",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token",
+        "Token Number (dropdown select)"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed yet; page serves as entry point to load rail wagon details once a valid token is selected or scanned. After token selection, it is expected to reveal wagon loading details, commodity, quantity, and shed-specific dispatch information relevant to Sheds 2, 16, 17.",
+      "notes": "Page requires a Token Number to be selected or scanned before any loading data or form fields are populated. Currently blank — no table, no pre-loaded data visible. Two input modes available: QR/barcode scan or manual dropdown entry. The selected token would correspond to a rail movement order authorizing loading from the shed. Shed Incharge at FSD Sabarmati should ensure token belongs to Sheds 2, 16, or 17 before proceeding.",
+      "url": "https://annadarpan.in/movementByRail/loading",
+      "breadcrumb": "Reports > Movement By Rail > Loading",
+      "snapshot": "explore/explore_107.png"
+    },
+    "https://annadarpan.in/movementByRail/editLoading": {
+      "page_name": "Edit Loading - Movement By Rail",
+      "page_type": "form",
+      "purpose": "Allows authorized users to edit an existing rail loading transaction by selecting or scanning a token number for Movement By Rail operations.",
+      "filters": [
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "No live data is displayed on this page until a Token Number is selected or scanned; once a token is chosen, it would expose editable rail loading details such as wagon number, commodity, quantity, shed/stack source, and dispatch information tied to that token.",
+      "notes": "Page is in a pre-data state — requires a Token Number to be either scanned (via QR/barcode) or manually entered/selected from dropdown before any loading record loads for editing. Shed relevance is medium because rail loading edits may involve grain dispatched from Sheds 2, 16, or 17 at FSD Sabarmati, but the shed incharge must ensure the token belongs to their assigned sheds. Two input modes available: Scan Token (radio, unselected) and Enter/Select Token (radio, selected by default).",
+      "url": "https://annadarpan.in/movementByRail/editLoading",
+      "breadcrumb": "Reports > Movement By Rail > Edit Loading",
+      "snapshot": "explore/explore_108.png"
+    },
+    "https://annadarpan.in/movementByRail/stacking": {
+      "page_name": "Stacking - Movement By Rail",
+      "page_type": "form",
+      "purpose": "Record stacking of food grain bags received via rail movement by selecting or scanning a rail token number for a specific wagon/consignment.",
+      "filters": [
+        {
+          "name": "Token Input Mode",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed until a Token Number is selected; upon selection, likely provides wagon/rake details, commodity, quantity, and stacking assignment relevant to Sheds 2, 16, or 17 at FSD Sabarmati.",
+      "notes": "Page requires a Token Number to be entered or selected before any stacking data or form fields load. Two input modes are available: barcode/QR scan or manual dropdown selection. Currently in 'Enter / Select Token' mode by default. No table or stacking data is visible in the current state — the form is gated on token selection first.",
+      "url": "https://annadarpan.in/movementByRail/stacking",
+      "breadcrumb": "Reports > Movement By Rail > Stacking",
+      "snapshot": "explore/explore_109.png"
+    },
+    "https://annadarpan.in/movementByRail/editStacking": {
+      "page_name": "Edit Stacking - Movement By Rail",
+      "page_type": "form",
+      "purpose": "Allows a Shed Incharge to edit existing stacking records for food grain received via rail movement by selecting or scanning a token number.",
+      "filters": [
+        {
+          "name": "Token Selection Mode",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token",
+        "Token Number (dropdown select)"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed until a Token Number is selected or scanned. Once a token is chosen, it is expected to populate stacking details (e.g. wagon details, commodity, quantity, stack location) for editing against Sheds 2, 16, or 17.",
+      "notes": "Page is in a gated/pre-load state — no stacking data is visible until a valid token is provided. Two input modes are available: barcode scan or manual dropdown selection. The 'Enter / Select Token' radio button is pre-selected by default. This page is directly relevant to Shed Incharge operations for correcting or updating stacking entries of rail-received stock in assigned sheds.",
+      "url": "https://annadarpan.in/movementByRail/editStacking",
+      "breadcrumb": "Reports > Movement By Rail > Edit Stacking",
+      "snapshot": "explore/explore_110.png"
+    },
+    "https://annadarpan.in/movementByRail/stackWiseWeightBreakup": {
+      "page_name": "Stack Wise Weight Break Up - Movement By Rail",
+      "page_type": "form",
+      "purpose": "Allows a shed incharge to retrieve and view the stack-wise weight break-up details for a specific rail movement token, showing how total weight is distributed across individual stacks during rail dispatch operations.",
+      "filters": [
+        {
+          "name": "Token Input Method",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once a valid rail movement token is selected, this page provides the weight contribution of each stack (likely Sheds 2, 16, 17) loaded into a rail wagon/rake, enabling the shed incharge to verify that stack-level weights reconcile with the total dispatch weight recorded against the token.",
+      "notes": "Page is in a pre-data state — no table or results are visible until a Token Number is selected or scanned. The token input method defaults to 'Enter / Select Token' (radio button pre-selected). Token Number dropdown has no pre-populated options visible. Data will only load after a valid token is chosen. This function sits under the 'Movement By Rail' module, relevant for rake loading operations at FSD Sabarmati siding.",
+      "url": "https://annadarpan.in/movementByRail/stackWiseWeightBreakup",
+      "breadcrumb": "Reports > Movement By Rail > Stack Wise Weight Break Up",
+      "snapshot": "explore/explore_111.png"
+    },
+    "https://annadarpan.in/movementByShip/tokensList": {
+      "page_name": "Movement by Ship - Token List",
+      "page_type": "list",
+      "purpose": "View and track token details for food grain movement by ship, filterable by date range, to monitor ship dispatch/receipt tokens at the depot.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Search By Token Number",
+          "type": "text",
+          "options": []
+        },
+        {
+          "name": "Filters",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Density",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "5",
+          "type": "dropdown",
+          "options": [
+            "5",
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        }
+      ],
+      "data_columns": [
+        "TOKEN NUMBER",
+        "TRUCK NUMBER",
+        "COMMODITY",
+        "TOKEN ISSUED DATE",
+        "TOKEN STATUS",
+        "ACTIONS"
+      ],
+      "actions": [
+        "REFRESH",
+        "FILTERS",
+        "DENSITY",
+        "EXPORT"
+      ],
+      "shed_relevance": "low",
+      "data_provides": "List of ship movement tokens including token number, associated truck number, commodity type, token issuance date, and current token status; allows shed incharge to track ship-based dispatches or receipts linked to the depot",
+      "notes": "Page currently shows no data (0-0 of 0 records) for the selected date 03-05-2026; data will populate only after a valid date range with existing ship movement tokens is selected and REFRESH is clicked. Ship movement is less directly relevant to day-to-day shed operations for Sheds 2/16/17 compared to road/rail movement modules. The EXPORT option allows downloading token data once loaded.",
+      "url": "https://annadarpan.in/movementByShip/tokensList",
+      "breadcrumb": "Reports > Movement by Ship > Token List",
+      "snapshot": "explore/explore_112.png"
+    },
+    "https://annadarpan.in/movementByShip/loading": {
+      "page_name": "Loading - Movement by Ship",
+      "page_type": "form",
+      "purpose": "Record and process the loading of food grain onto a ship for outward movement by entering or scanning a dispatch token number.",
+      "filters": [
+        {
+          "name": "Token Input Method",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token",
+        "Token Number (dropdown select)"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "No live data is visible until a Token Number is selected or scanned; once a token is provided, the form is expected to load shipment/loading details such as commodity, quantity, shed source, and vessel information associated with that dispatch token.",
+      "notes": "Page requires a Token Number to be entered or scanned before any loading data or form fields are populated — currently in a blank/pre-selection state. Ship movement loading is less directly tied to day-to-day shed stacking ops for Sheds 2/16/17 compared to road/rail movement, but shed incharge may need to confirm stock leaving from their assigned sheds. The 'Enter / Select Token' radio button is currently selected by default.",
+      "url": "https://annadarpan.in/movementByShip/loading",
+      "breadcrumb": "Reports > Movement by Ship > Loading",
+      "snapshot": "explore/explore_113.png"
+    },
+    "https://annadarpan.in/movementByShip/stacking": {
+      "page_name": "Stacking - Movement by Ship",
+      "page_type": "form",
+      "purpose": "Record and process stacking operations for food grain received via ship movement by selecting or scanning a token number.",
+      "filters": [
+        {
+          "name": "Token Input Mode",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token",
+        "Token Number (dropdown selection)"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed until a Token Number is selected or scanned; once a token is provided, the page is expected to load stacking details for ship-received consignments relevant to the shed incharge's assigned sheds (Sheds 2, 16, 17) at FSD Sabarmati depot.",
+      "notes": "Page requires mandatory Token Number selection before any stacking data or form fields are rendered. Two input modes are available: scanning a physical token QR/barcode or manually entering/selecting a token from the dropdown. The dropdown currently shows no pre-loaded options. The shed incharge should ensure the token corresponds to a consignment assigned to their accessible sheds (2, 16, 17). This page is under the 'Movement by Ship' module, alongside Token List and Loading sub-sections.",
+      "url": "https://annadarpan.in/movementByShip/stacking",
+      "breadcrumb": "Reports > Movement by Ship > Stacking",
+      "snapshot": "explore/explore_114.png"
+    },
+    "https://annadarpan.in/internalMovement/viewTokenList": {
+      "page_name": "Internal Movement Token List",
+      "page_type": "list",
+      "purpose": "View and track internal movement tokens (truck-wise commodity movement within depot) filtered by date range for the logged-in depot.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Token Number Search",
+          "type": "text",
+          "options": []
+        },
+        {
+          "name": "Filters",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Density",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "5",
+          "type": "dropdown",
+          "options": [
+            "5",
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        }
+      ],
+      "data_columns": [
+        "Truck Number",
+        "Token Number",
+        "Commodity",
+        "Token Status",
+        "Actions"
+      ],
+      "actions": [
+        "Refresh",
+        "Filters",
+        "Density",
+        "Export",
+        "Add Internal Movement",
+        "Token List",
+        "Loading",
+        "Stacking",
+        "Direct Stacking"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Live list of internal movement tokens for the depot showing truck number, token number, commodity being moved, and current token status — enabling Shed Incharge to track intra-depot commodity transfers relevant to Sheds 2, 16, and 17.",
+      "notes": "Page currently shows 'No Data to display' (0–0 of 0 records) for the default date 03-05-2026; data will load only after selecting a valid date range and clicking Refresh. Default rows per page is set to 5. Token search field allows lookup by token number. Export option available once data is populated. Date shown (03-05-2026) appears to be a future date which may explain absence of data.",
+      "url": "https://annadarpan.in/internalMovement/viewTokenList",
+      "breadcrumb": "Reports > Internal Movement > Token List",
+      "snapshot": "explore/explore_115.png"
+    },
+    "https://annadarpan.in/internalMovement/loading": {
+      "page_name": "Loading - Internal Movement",
+      "page_type": "form",
+      "purpose": "Allows shed incharge to record/initiate loading operations for internal movement of food grains by selecting or scanning a movement token.",
+      "filters": [
+        {
+          "name": "Token Input Mode",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed yet; page requires a valid internal movement token to be scanned or selected before any loading details, bag counts, commodity info, or source/destination shed data are revealed.",
+      "notes": "Page is in a pre-data state — no operational data loads until a Token Number is provided. Two input modes are available: QR/barcode scan or manual token entry via dropdown. This is directly relevant to Sheds 2, 16, 17 for recording outward loading during inter-shed or intra-depot internal movements. Token Number field is mandatory (marked with *).",
+      "url": "https://annadarpan.in/internalMovement/loading",
+      "breadcrumb": "Reports > Internal Movement > Loading",
+      "snapshot": "explore/explore_116.png"
+    },
+    "https://annadarpan.in/internalMovement/stacking": {
+      "page_name": "Stacking - Internal Movement",
+      "page_type": "form",
+      "purpose": "Allows the Shed Incharge to record stacking details for goods received via internal movement by selecting or scanning a token number.",
+      "filters": [
+        {
+          "name": "Token Input Mode",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed yet; the page requires a valid internal movement token number to be scanned or selected before any stacking details or associated grain/bag data loads for Sheds 2, 16, or 17.",
+      "notes": "Page is in a pre-data state — no stacking information, commodity details, bag counts, or shed/stack assignment fields are visible until a Token Number is provided. The user must first choose input mode (Scan or Enter/Select) and then supply a token; only then will the form populate with actionable stacking fields. Relevant to daily inward stacking ops for the logged-in Shed Incharge managing Sheds 2, 16, 17 at FSD Sabarmati.",
+      "url": "https://annadarpan.in/internalMovement/stacking",
+      "breadcrumb": "Reports > Internal Movement > Stacking",
+      "snapshot": "explore/explore_117.png"
+    },
+    "https://annadarpan.in/physicalVerification/tokensList": {
+      "page_name": "Physical Verification Token List",
+      "page_type": "list",
+      "purpose": "View and manage physical verification tokens issued for truck-based commodity verification at the depot, filterable by date range.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Search By Token Number",
+          "type": "text",
+          "options": []
+        },
+        {
+          "name": "Filters",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Density",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "5",
+          "type": "dropdown",
+          "options": [
+            "5",
+            "10",
+            "20",
+            "50",
+            "100"
+          ]
+        }
+      ],
+      "data_columns": [
+        "TOKEN NUMBER",
+        "TRUCK NUMBER",
+        "COMMODITY",
+        "TOKEN ISSUED DATE",
+        "TOKEN STATUS",
+        "ACTIONS"
+      ],
+      "actions": [
+        "REFRESH",
+        "FILTERS",
+        "DENSITY",
+        "EXPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "List of physical verification tokens with associated truck numbers, commodities, token issuance dates, and current token status — allowing a Shed Incharge to track and act on PV tokens relevant to sheds 2, 16, and 17.",
+      "notes": "Page currently shows 'No Data to display' (0–0 of 0 records). Both From Date and To Date are set to 03-05-2026; data will only load after clicking REFRESH with a valid date range that has token activity. The ACTIONS column likely provides per-row operations (e.g. view/edit token) but is not populated due to no data. Rows per page is set to 5. User must select an appropriate date range and refresh to retrieve live token data.",
+      "url": "https://annadarpan.in/physicalVerification/tokensList",
+      "breadcrumb": "Reports > Physical Verification > Token List",
+      "snapshot": "explore/explore_118.png"
+    },
+    "https://annadarpan.in/physicalVerification/shedOperations/stacking": {
+      "page_name": "Stacking - Physical Verification",
+      "page_type": "form",
+      "purpose": "Allows a Shed Incharge to perform physical verification of stacking operations by selecting or scanning a PV token to record/verify actual stack positions of food grain bags in the depot.",
+      "filters": [
+        {
+          "name": "Token Input Method",
+          "type": "checkbox",
+          "options": [
+            "Scan Token",
+            "Enter / Select Token"
+          ]
+        },
+        {
+          "name": "Token Number",
+          "type": "dropdown",
+          "options": []
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "Scan Token",
+        "Enter / Select Token"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data is displayed yet. Once a valid PV Token Number is selected or scanned, the page is expected to load stacking physical verification details such as stack identity, commodity, quantity, bag count, and shed location relevant to Sheds 2, 16, or 17.",
+      "notes": "Page requires mandatory Token Number selection before any data or form fields are rendered. Two input modes are available: QR/barcode scan or manual dropdown selection. Currently in 'Enter / Select Token' mode. No token has been selected yet, so the form body is completely empty. Token dropdown options are dynamically populated from the system and none are visible at rest state. This page is under the Physical Verification > Stacking sub-menu path.",
+      "url": "https://annadarpan.in/physicalVerification/shedOperations/stacking",
+      "breadcrumb": "Reports > Physical Verification > Stacking",
+      "snapshot": "explore/explore_119.png"
+    },
+    "https://annadarpan.in/reporting/DepotWiseCurrentStock": {
+      "page_name": "Commodity Current Stock Report",
+      "page_type": "report",
+      "purpose": "View the current stock of commodities at the depot level filtered by crop year, expressed in selected units, with options to print or export the report.",
+      "filters": [
+        {
+          "name": "Crop Year",
+          "type": "dropdown",
+          "options": [
+            "All Crop Years",
+            "2026-27",
+            "2025-26",
+            "2024-25",
+            "2023-24",
+            "2022-23",
+            "2021-22",
+            "2020-21",
+            "2019-20",
+            "2018-19",
+            "2017-18",
+            "2016-17",
+            "2015-16",
+            "2014-15",
+            "2013-14",
+            "2012-13",
+            "2011-12",
+            "2010-11",
+            "2009-10"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once Crop Year is selected and VIEW REPORT is triggered, this page would show the current physical stock of food grain commodities (e.g. wheat, rice) held at FSD Sabarmati depot, broken down likely by commodity type and stack/shed, in metric tons — directly relevant for Shed 2, 16, and 17 stock monitoring.",
+      "notes": "Page is in a blank/empty state — no data is displayed yet because the mandatory 'Crop Year' filter (marked with red asterisk) has not been selected. Report will not load until Crop Year is chosen and VIEW REPORT is clicked. The URL path 'DepotWiseCurrentStock' suggests data is aggregated at depot level, not individual shed level, which may limit granularity for a Shed Incharge managing only Sheds 2, 16, and 17.",
+      "url": "https://annadarpan.in/reporting/DepotWiseCurrentStock",
+      "breadcrumb": "Reports > Stock Reports > Commodity Current Stock Report",
+      "snapshot": "explore/explore_201.png"
+    },
+    "https://annadarpan.in/reporting/shedWiseStockReport": {
+      "page_name": "Shed Wise Stock Report",
+      "page_type": "report",
+      "purpose": "View current stock for a specific shed, filtered by shed number, commodity, crop year, and units.",
+      "filters": [
+        {"name": "Shed", "type": "dropdown", "options": ["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25"]},
+        {"name": "Commodity", "type": "dropdown", "options": ["ALL","Wheat","Raw Rice","Parboiled Rice"]},
+        {"name": "Crop Year", "type": "dropdown", "options": ["All Crop Years"]},
+        {"name": "Units", "type": "dropdown", "options": ["Mtons","Qtls","Kgs"]}
+      ],
+      "actions": ["VIEW REPORT", "PRINT", "EXPORT REPORT"],
+      "shed_relevance": "high",
+      "data_provides": "Shed-specific current stock — use shed=2, 16, or 17 to see stock only for that shed.",
+      "url": "https://annadarpan.in/reporting/shedWiseStockReport",
+      "breadcrumb": "Reports > Stock Reports > Shed Wise Stock"
+    },
+    "https://annadarpan.in/reporting/STOCK": {
+      "page_name": "Stock Reports",
+      "page_type": "dashboard",
+      "purpose": "Serves as a navigation hub listing all available stock-related reports for food grain inventory management at an FCI depot.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Shed Wise Stock",
+        "Commodity Current Stock Report",
+        "Cropyearwise Current Stock Holding",
+        "Date Wise, Commodity Wise Current Stock Report",
+        "Shed Wise Register",
+        "Depot Average Offtake and Stock Position",
+        "Date wise Shed Stock",
+        "Stack Wise Register",
+        "Evening Stock Position",
+        "Monthly Stock Statement Summary Report",
+        "Stack Completion Register",
+        "Godown Report",
+        "Stack Card Report",
+        "Monthly Stock Account"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "This page itself shows no live data — it is a report index. Once navigated, a Shed Incharge for Sheds 2/16/17 can access: current stock by shed, stack-wise inventory registers, date-wise shed stock movements, evening stock positions, stack completion status, and monthly stock summaries relevant to their assigned sheds.",
+      "notes": "This is a pure navigation/index page with no filters, tables, or live data rendered. All 14 report links are clickable hyperlinks that lead to individual report pages where further filters (such as shed number, date range, commodity) will likely be required before data loads. Reports most directly relevant to a Shed Incharge are: 'Shed Wise Stock', 'Date wise Shed Stock', 'Stack Wise Register', 'Evening Stock Position', 'Shed Wise Register', and 'Stack Completion Register'. The left sidebar confirms the user has access to modules including Sheds and Stacks, Daily Transactions, Sales, Imports, Movement (Road/Rail/Ship), Internal Movement, Manage Stacks, Physical Verification, Priority Listing, Labour Management, Reports, Gunny Management, and Ticket Management System.",
+      "url": "https://annadarpan.in/reporting/STOCK",
+      "breadcrumb": "Reports > Stock Reports",
+      "snapshot": "explore/explore_202.png"
+    },
+    "https://annadarpan.in/reporting/DAILY_REPORTS": {
+      "page_name": "Daily Reports",
+      "page_type": "list",
+      "purpose": "Provides navigation links to daily operational reports covering issues, receipts, and dispatches at both depot and shed level.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Daily Statement Of Issues (DSI)",
+        "Daily Statement Of Receipts (DSR)",
+        "Daily Dispatch Report (DDR)",
+        "Shed Wise DSR (Daily Statement Of Receipts) Report",
+        "Shed Wise DSI (Daily Statement Of Issues) Report",
+        "Shed Wise DDR (Daily Dispatch Report) Report"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Navigation entry points to six daily reports: depot-level DSI, DSR, DDR (aggregate across all sheds), and shed-wise variants of DSR, DSI, DDR which allow filtering by individual shed — directly useful for monitoring daily grain receipts, issues, and dispatches for Sheds 2, 16, and 17.",
+      "notes": "This is a pure navigation/index page with no data displayed directly. Each link leads to a separate report page that will likely require date and shed filters before data loads. Shed-wise reports (DSR, DSI, DDR) are most relevant for the logged-in Shed Incharge as they can be scoped to Sheds 2, 16, 17. Depot-level reports (DSI, DSR, DDR) show aggregate data across the full FSD Sabarmati depot.",
+      "url": "https://annadarpan.in/reporting/DAILY_REPORTS",
+      "breadcrumb": "Reports > Daily Reports",
+      "snapshot": "explore/explore_203.png"
+    },
+    "https://annadarpan.in/reporting/STORAGE_LOSS": {
+      "page_name": "Storage Loss Reports",
+      "page_type": "dashboard",
+      "purpose": "Provides a navigation hub for accessing various storage loss and gain reports across sheds, depots, and commodities for FCI grain management.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Shed Wise Storage Loss Report",
+        "Depot Storage Loss Report",
+        "Commodity Storage Loss Report",
+        "Killed Stack History Report",
+        "Storage Loss/Gain At Depot",
+        "Shed Wise Monthly Storage Loss",
+        "29.10 Statement - Rice",
+        "29.10 Statement - Wheat"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "No live data on this page itself; serves as an index/launcher for sub-reports. Shed Incharge for Sheds 2/16/17 can access 'Shed Wise Storage Loss Report' and 'Shed Wise Monthly Storage Loss' for shed-specific loss data, 'Killed Stack History Report' for stack closure records, and '29.10 Statements' for commodity-wise (Rice/Wheat) loss statements relevant to their sheds.",
+      "notes": "This is a pure navigation/index page with no filters, tables, or live data rendered. All report links are clickable navigations to sub-pages where actual filters (shed number, date range, commodity, depot) will need to be selected before data loads. 'Shed Wise Storage Loss Report' and 'Shed Wise Monthly Storage Loss' are most directly relevant to a Shed Incharge role. '29.10 Statement' reports are statutory FCI loss reporting formats specific to Rice and Wheat commodities.",
+      "url": "https://annadarpan.in/reporting/STORAGE_LOSS",
+      "breadcrumb": "Reports > Storage Loss Reports",
+      "snapshot": "explore/explore_204.png"
+    },
+    "https://annadarpan.in/reporting/MB_ROAD": {
+      "page_name": "Movement by Road Reports",
+      "page_type": "dashboard",
+      "purpose": "Serves as a navigation hub listing all road-movement related reports for tracking truck dispatch, receipt, transit loss, stock in transit, and fleet details.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Movement Order Details",
+        "Transit Loss by Road",
+        "MBR Truck Receipt",
+        "Truck Fleet",
+        "Stock In Transit",
+        "Movement By Road Truck Dispatch Transaction",
+        "Movement By Road Truck Arrival & Depature Report"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "No live data on this page itself; provides navigational links to 7 sub-reports covering road movement orders, transit losses, truck receipts, fleet status, stock in transit, dispatch transactions, and truck arrival/departure — all relevant to tracking grain movement to/from sheds via road transport.",
+      "notes": "This is a pure navigation/index page with no filters, tables, or live data rendered directly. User must click one of the 7 report links to load actual data. Shed Incharge at FSD Sabarmati with Sheds 2/16/17 would find 'MBR Truck Receipt', 'Stock In Transit', and 'Movement By Road Truck Arrival & Depature Report' most directly relevant to daily shed operations. 'Depature' appears to be a typo for 'Departure' in the source system.",
+      "url": "https://annadarpan.in/reporting/MB_ROAD",
+      "breadcrumb": "Reports > Movement By Road Reports",
+      "snapshot": "explore/explore_205.png"
+    },
+    "https://annadarpan.in/reporting/QUALITY_REPORTS": {
+      "page_name": "Quality Reports",
+      "page_type": "dashboard",
+      "purpose": "Serves as a navigation hub listing all quality-related reports available for grain management operations at an FCI depot.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Inspection Register",
+        "Daily Fumigation Register",
+        "Fumigation Register",
+        "Spraying Register",
+        "Stack Wise Inspection Register",
+        "Daily Spraying Register",
+        "Specification Report",
+        "Quality Register",
+        "Inventory Stock Report",
+        "Rejection Register",
+        "Wagon Wise Quality Register",
+        "Master Analysis Register (Rice)",
+        "TA Wise Analysis Register (Rice)",
+        "Procurement Moisture Report",
+        "Shed Wise Disposal Report",
+        "Joint Sample Register Of Stock Issued Under Various GOI Schemes",
+        "Appeal Register",
+        "25% Test Check Report"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "This is a report index page only — no live data is displayed directly. After clicking a report link, a Shed Incharge for Sheds 2/16/17 can access fumigation schedules, spraying records, inspection logs, stack-wise quality status, rejection records, specification compliance, and disposal reports relevant to their assigned sheds.",
+      "notes": "This page is purely a navigation/index page with clickable report links — no data, no filters, and no table columns are rendered here. Each link navigates to a sub-report page which will likely require further filter selection (e.g. date range, shed number, commodity) before data loads. Most relevant reports for daily shed operations are: Inspection Register, Daily Fumigation Register, Spraying Register, Stack Wise Inspection Register, Quality Register, and Shed Wise Disposal Report.",
+      "url": "https://annadarpan.in/reporting/QUALITY_REPORTS",
+      "breadcrumb": "Reports > Quality Reports",
+      "snapshot": "explore/explore_206.png"
+    },
+    "https://annadarpan.in/reporting/PROCUREMENT": {
+      "page_name": "Procurement Reports",
+      "page_type": "dashboard",
+      "purpose": "Serves as a navigation hub listing all available procurement-related reports for FCI depot operations including CMR transactions, mandi procurement, rejections, and acceptance registers.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "CMR Procurement Report",
+        "Mandi Procurement Report",
+        "Agency Wise Crop Year Wise CMR Transaction Report",
+        "CMR Rejection",
+        "Dumping Register",
+        "Acceptance/Approval Register (Depot)",
+        "Acceptance/Approval Register (QC)"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "A shed incharge can navigate to sub-reports covering: CMR-based grain procurement volumes, mandi-level procurement data, agency and crop-year wise CMR transactions, CMR rejection records, dumping register entries, and depot/QC level acceptance or approval registers — all relevant to tracking inward grain procurement at FSD Sabarmati",
+      "notes": "This is a pure navigation/index page with no data rendered directly; no filters are present at this level; actual data loads only after clicking into individual report links; Acceptance/Approval Register (Depot) and CMR Rejection are most directly relevant to a Shed Incharge monitoring inward stock acceptance for Sheds 2, 16, 17; Dumping Register may also be relevant for shed-level dumping activity tracking",
+      "url": "https://annadarpan.in/reporting/PROCUREMENT",
+      "breadcrumb": "Reports > Procurement Reports",
+      "snapshot": "explore/explore_207.png"
+    },
+    "https://annadarpan.in/reporting/REPORTS_CATEGORY_WEIGHBRIDE": {
+      "page_name": "Weighbridge Reports",
+      "page_type": "dashboard",
+      "purpose": "Acts as a navigation hub for weighbridge-related reports, currently offering access to the Weighbridge Register report for tracking vehicle weighing transactions at the depot.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Weighbridge Register"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "No live data is displayed on this page itself; it only provides a navigational link to the Weighbridge Register report, which would contain records of gross/tare/net weights of vehicles carrying food grain in or out of the depot, relevant to import and dispatch operations affecting Sheds 2, 16, and 17.",
+      "notes": "This is a category landing page with only one report available: 'Weighbridge Register'. No filters, tables, or data are rendered here. The user must click 'Weighbridge Register' to navigate to the actual report. Weighbridge data is indirectly relevant to a Shed Incharge as it captures weight-based receipt and dispatch transactions that correspond to stack updates in assigned sheds. Page URL segment 'REPORTS_CATEGORY_WEIGHBRIDE' suggests a possible typo in the system ('WEIGHBRIDE' instead of 'WEIGHBRIDGE').",
+      "url": "https://annadarpan.in/reporting/REPORTS_CATEGORY_WEIGHBRIDE",
+      "breadcrumb": "Reports > Weighbridge Reports",
+      "snapshot": "explore/explore_208.png"
+    },
+    "https://annadarpan.in/reporting/REPORTS_CATEGORY_DISPOSAL": {
+      "page_name": "Disposal Reports",
+      "page_type": "dashboard",
+      "purpose": "Navigation hub to access disposal-related reports including Damage Register and Disposal Report for food grain management at the depot.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Damage Register",
+        "Disposal Report"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "No live data on this page itself; acts as a category landing page providing navigation links to two sub-reports: (1) Damage Register — tracks damaged food grain stock, relevant for shed-level damage recording in Sheds 2/16/17; (2) Disposal Report — tracks disposal of food grain stock, useful for monitoring outward disposals from assigned sheds.",
+      "notes": "This is a pure navigation/index page with no filters, tables, or live data. Actual operational data is only available after clicking through to either 'Damage Register' or 'Disposal Report' sub-links. Both reports are likely to require further filter selection (e.g., shed number, date range, commodity) before data loads. Shed Incharge with access to Sheds 2, 16, 17 should be able to filter results to their assigned sheds within the sub-reports.",
+      "url": "https://annadarpan.in/reporting/REPORTS_CATEGORY_DISPOSAL",
+      "breadcrumb": "Reports > Disposal Reports",
+      "snapshot": "explore/explore_209.png"
+    },
+    "https://annadarpan.in/reporting/REPORTS_CATEGORY_LABOUR": {
+      "page_name": "Labour Reports",
+      "page_type": "dashboard",
+      "purpose": "Provides a navigation hub for accessing various labour-related reports including gang lists, attendance, work done registers, and work slips for labour management at the depot.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Gang Wise Labour List",
+        "Labour Attendence Register",
+        "Work Done Register",
+        "Ancillary Labour Work Slip",
+        "Labour Category and Gang Wise Work Slip"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Navigation links to five labour reports: gang-wise labour lists, attendance records, work done registers, ancillary labour work slips, and category/gang-wise work slips — all directly relevant to tracking daily labour activity in Sheds 2, 16, and 17.",
+      "notes": "This is a report category landing page with no data rendered directly; each link navigates to a separate report page where filters (likely date, shed, gang) will need to be selected before data loads. No filters or table columns are present on this page itself. The misspelling 'Attendence' appears in the UI as-is.",
+      "url": "https://annadarpan.in/reporting/REPORTS_CATEGORY_LABOUR",
+      "breadcrumb": "Reports > Labour Reports",
+      "snapshot": "explore/explore_210.png"
+    },
+    "https://annadarpan.in/reporting/DEAD_STOCK_REPORTS": {
+      "page_name": "Dead Stock Reports",
+      "page_type": "dashboard",
+      "purpose": "Provides a navigation hub for accessing various dead stock, gunny, chemical, and asset-related reports for warehouse management operations.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Gunny Register Report",
+        "Chemical Consumption Register Report",
+        "Chemical Stock Register Report",
+        "Asset consumption",
+        "Gunny Reconciliation Report",
+        "Gunny Procurement Report",
+        "Dead Stock Register",
+        "Asset Super Type Wise Asset Summary Report"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "No live data on this page itself; acts as a landing/index page linking to 8 sub-reports covering gunny bag inventory and reconciliation, chemical stock and consumption, asset tracking and consumption, gunny procurement, and dead stock register — all relevant to physical stock management at a depot shed level.",
+      "notes": "This is a pure navigation/index page with no filters, tables, or data rendered directly. Each listed item is a clickable link that navigates to the respective report. Actual data (filtered by shed, date range, commodity etc.) will only be available after navigating into individual reports. Shed Incharge at FSD Sabarmati with Sheds 2/16/17 would find Gunny Register Report, Gunny Reconciliation Report, and Dead Stock Register most directly relevant to daily shed operations. No data loads on this page itself.",
+      "url": "https://annadarpan.in/reporting/DEAD_STOCK_REPORTS",
+      "breadcrumb": "Reports > Dead Stock",
+      "snapshot": "explore/explore_211.png"
+    },
+    "https://annadarpan.in/reporting/REPORTS_CATEGORY_MSA_REPORTS": {
+      "page_name": "MSA Reports",
+      "page_type": "dashboard",
+      "purpose": "Provides navigation hub for MSA (Monthly Stock Account) reports including issue statements, receipt statements, and master ledger for food grain stock accounting.",
+      "filters": [],
+      "data_columns": [],
+      "actions": [
+        "Monthly Issue Statement",
+        "Monthly Receipt Statement",
+        "Master Ledger"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Navigation links to three MSA sub-reports: (1) Monthly Issue Statement — outward movement of grain per month, (2) Monthly Receipt Statement — inward receipt of grain per month, (3) Master Ledger — consolidated stock account ledger; all directly relevant for reconciling stock in Sheds 2, 16, 17 at FSD Sabarmati.",
+      "notes": "This is a pure navigation/index page with no filters or data displayed directly. Actual data loads only after clicking one of the three report links. No shed-specific filtering is applied at this level — shed/stack filtering likely occurs within each sub-report. All three reports are standard MSA documents used by Shed Incharge for monthly stock reconciliation and audit compliance.",
+      "url": "https://annadarpan.in/reporting/REPORTS_CATEGORY_MSA_REPORTS",
+      "breadcrumb": "Reports > MSA Reports",
+      "snapshot": "explore/explore_212.png"
+    },
+    "https://annadarpan.in/reporting/depotDSIReport": {
+      "page_name": "Daily Statement Of Issues (DSI)",
+      "page_type": "report",
+      "purpose": "Generate and export a daily statement of food grain issues (dispatches/releases) from depot sheds for a selected date range, commodity, variety, crop year, and shed.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "ALL",
+            "Bajra",
+            "FRK Parboiled Rice",
+            "FRK Raw Rice",
+            "Jowar",
+            "Kutki",
+            "Maize",
+            "Paddy",
+            "Parboiled Rice",
+            "Ragi",
+            "Raw Rice",
+            "Wheat"
+          ]
+        },
+        {
+          "name": "Variety",
+          "type": "dropdown",
+          "options": [
+            "No Options Available"
+          ]
+        },
+        {
+          "name": "Crop Year",
+          "type": "dropdown",
+          "options": [
+            "All Crop Years",
+            "2026-27",
+            "2025-26",
+            "2024-25",
+            "2023-24",
+            "2022-23",
+            "2021-22",
+            "2020-21",
+            "2019-20",
+            "2018-19",
+            "2017-18",
+            "2016-17",
+            "2015-16",
+            "2014-15",
+            "2013-14",
+            "2012-13",
+            "2011-12",
+            "2010-11",
+            "2009-10"
+          ]
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "All",
+            "Direct Delivery",
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage",
+            "Silo"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Daily grain issue (outflow/dispatch) records filtered by shed, commodity, variety, and crop year for a specified date range; useful for tracking how much stock left Sheds 2, 16, or 17 on any given day.",
+      "notes": "No data is displayed yet — report area is blank because all mandatory filters (marked with *) including Commodity, Variety, Crop Year, and Shed must be selected before clicking VIEW REPORT. Default dates are pre-filled as 03-05-2026. Export options include PDF format. Shed Incharge at FSD Sabarmati should only see Sheds 2, 16, 17 in the Shed dropdown based on their access profile.",
+      "url": "https://annadarpan.in/reporting/depotDSIReport",
+      "breadcrumb": "Reports > Daily Reports > Daily Statement Of Issues (DSI)",
+      "snapshot": "explore/explore_301.png"
+    },
+    "https://annadarpan.in/reporting/depotDSRReport": {
+      "page_name": "Daily Statement Of Receipts (DSR)",
+      "page_type": "report",
+      "purpose": "Generate and export a daily statement of food grain receipts at the depot, filterable by date range, commodity, variety, crop year, and shed.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "ALL",
+            "Bajra",
+            "FRK Parboiled Rice",
+            "FRK Raw Rice",
+            "Jowar",
+            "Kutki",
+            "Maize",
+            "Paddy",
+            "Parboiled Rice",
+            "Ragi",
+            "Raw Rice",
+            "Wheat"
+          ]
+        },
+        {
+          "name": "Variety",
+          "type": "dropdown",
+          "options": [
+            "No Options Available"
+          ]
+        },
+        {
+          "name": "Crop Year",
+          "type": "dropdown",
+          "options": [
+            "All Crop Years",
+            "2026-27",
+            "2025-26",
+            "2024-25",
+            "2023-24",
+            "2022-23",
+            "2021-22",
+            "2020-21",
+            "2019-20",
+            "2018-19",
+            "2017-18",
+            "2016-17",
+            "2015-16",
+            "2014-15",
+            "2013-14",
+            "2012-13",
+            "2011-12",
+            "2010-11",
+            "2009-10"
+          ]
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "All",
+            "Direct Delivery",
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage",
+            "Silo"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Daily receipt (inward) transactions of food grains for selected sheds (2, 16, or 17) within a specified date range, broken down by commodity, variety, and crop year, exportable as PDF for record-keeping and auditing.",
+      "notes": "Page loads with default date set to 03-05-2026 for both From and To Date. No report data is visible yet — all mandatory fields (marked with *) including Commodity, Variety, Crop Year, and Shed must be selected before clicking VIEW REPORT to populate the report area. The shed incharge can filter to their authorized sheds (2, 16, 17) only. Export options include PDF format.",
+      "url": "https://annadarpan.in/reporting/depotDSRReport",
+      "breadcrumb": "Reports > Daily Reports > Daily Statement Of Receipts (DSR)",
+      "snapshot": "explore/explore_302.png"
+    },
+    "https://annadarpan.in/reporting/depotDDRReport": {
+      "page_name": "Daily Dispatch Report (DDR)",
+      "page_type": "report",
+      "purpose": "Generate and export a daily dispatch report showing outward movement of food grain commodities from the depot for a selected date range, commodity, variety, crop year, and shed.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "ALL",
+            "Bajra",
+            "FRK Parboiled Rice",
+            "FRK Raw Rice",
+            "Jowar",
+            "Kutki",
+            "Maize",
+            "Paddy",
+            "Parboiled Rice",
+            "Ragi",
+            "Raw Rice",
+            "Wheat"
+          ]
+        },
+        {
+          "name": "Variety",
+          "type": "dropdown",
+          "options": [
+            "No Options Available"
+          ]
+        },
+        {
+          "name": "Crop Year",
+          "type": "dropdown",
+          "options": [
+            "All Crop Years",
+            "2026-27",
+            "2025-26",
+            "2024-25",
+            "2023-24",
+            "2022-23",
+            "2021-22",
+            "2020-21",
+            "2019-20",
+            "2018-19",
+            "2017-18",
+            "2016-17",
+            "2015-16",
+            "2014-15",
+            "2013-14",
+            "2012-13",
+            "2011-12",
+            "2010-11",
+            "2009-10"
+          ]
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "All",
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Daily dispatch (outward issue/movement) quantities of food grain by commodity, variety, crop year, and shed for any selected date range; exportable as PDF for record-keeping and reporting to higher authorities.",
+      "notes": "No data is loaded on page open; user must select at minimum From Date, To Date, Commodity, Variety, Crop Year, and Shed (marked as required with asterisk) before clicking VIEW REPORT. Shed Incharge should restrict Shed selection to their assigned sheds 2, 16, or 17. Export formats visible include at least PDF. Default date shown is 03-05-2026 for both From and To Date. Units default to Mtons.",
+      "url": "https://annadarpan.in/reporting/depotDDRReport",
+      "breadcrumb": "Reports > Daily Reports > Daily Dispatch Report (DDR)",
+      "snapshot": "explore/explore_303.png"
+    },
+    "https://annadarpan.in/reporting/shedWiseDSRReport": {
+      "page_name": "Shed Wise DSR Report",
+      "page_type": "report",
+      "purpose": "Generate and export a Shed Wise Daily Statement of Receipt (DSR) showing grain receipt activity for a selected shed on a specific date.",
+      "filters": [
+        {
+          "name": "Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Daily receipt (inward) transactions for a specific shed on a chosen date, including quantity received in metric tons — directly useful for Shed 2, 16, or 17 incharge to verify and reconcile daily inward stock entries.",
+      "notes": "Page currently shows no data. Both Date (pre-filled as 03-05-2026) and Shed fields are mandatory (marked with *); the Shed dropdown has no option selected yet. Report area is blank — data will only load after selecting a Shed and clicking VIEW REPORT. The Shed dropdown options are not visible in the screenshot but the logged-in user has access to Sheds 2, 16, and 17 only. Export format is limited to PDF in the visible state.",
+      "url": "https://annadarpan.in/reporting/shedWiseDSRReport",
+      "breadcrumb": "Reports > Daily Reports > Shed Wise DSR (Daily Statement Of Receipts) Report",
+      "snapshot": "explore/explore_304.png"
+    },
+    "https://annadarpan.in/reporting/shedWiseDSIReport": {
+      "page_name": "Shed Wise DSI Report",
+      "page_type": "report",
+      "purpose": "Generate and view the Shed Wise Daily Statement of Receipt (DSI) for a selected shed and date, showing daily grain receipt data for operational tracking.",
+      "filters": [
+        {
+          "name": "Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Daily Statement of Receipt for a specific shed on a given date, showing inward movement and receipt of food grain stocks — directly relevant for Shed Incharge to verify and report daily receipts for Sheds 2, 16, or 17 at FSD Sabarmati.",
+      "notes": "Page shows no data currently; report area is blank because both mandatory filters (Date and Shed) must be selected before clicking VIEW REPORT. Date is pre-filled as 03-05-2026 but Shed dropdown has no selection yet. The Shed dropdown will likely be restricted to Sheds 2, 16, 17 based on the logged-in user's access. Export format currently fixed to PDF.",
+      "url": "https://annadarpan.in/reporting/shedWiseDSIReport",
+      "breadcrumb": "Reports > Daily Reports > Shed Wise DSI (Daily Statement Of Issues) Report",
+      "snapshot": "explore/explore_305.png"
+    },
+    "https://annadarpan.in/reporting/shedWiseDDRReport": {
+      "page_name": "Shed Wise DDR Report",
+      "page_type": "report",
+      "purpose": "Generate and view the Shed Wise Daily Statement of Receipt (DDR) for a selected shed and date, showing daily grain receipt transactions.",
+      "filters": [
+        {
+          "name": "Date",
+          "type": "date",
+          "options": [
+            "03-05-2026"
+          ]
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Daily receipt statement for a specific shed on a selected date, showing incoming food grain stock entries; directly useful for Shed Incharge to track daily receipts for Sheds 2, 16, or 17 at FSD Sabarmati depot.",
+      "notes": "Page shows no data yet — both Date and Shed filters are mandatory (marked with *); Shed dropdown is currently empty/unselected; report area is blank and will only populate after selecting a valid Shed and clicking VIEW REPORT. The Shed dropdown options are not visible in the screenshot but the logged-in user has access to Sheds 2, 16, and 17 only.",
+      "url": "https://annadarpan.in/reporting/shedWiseDDRReport",
+      "breadcrumb": "Reports > Daily Reports > Shed Wise DDR (Daily Dispatch Report) Report",
+      "snapshot": "explore/explore_306.png"
+    },
+    "https://annadarpan.in/reporting/ShedwiseStorageloss": {
+      "page_name": "Shed Wise Storage Loss Report",
+      "page_type": "report",
+      "purpose": "Generate and export a shed-wise storage loss report for a selected date range and specific shed, to track grain storage losses over time.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "All",
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Storage loss figures shed-wise for a specified date range, expressed in metric tons; directly applicable to Sheds 2, 16, and 17 at FSD Sabarmati for monitoring and accountability of grain losses.",
+      "notes": "Page shows no data currently — report area is blank. All three filters (From Date, To Date, Shed) are marked required (*) and must be selected before data loads. Default dates are set to 03-05-2026 (same day for both From and To). Shed dropdown is empty/unselected. The Shed Incharge has access only to Sheds 2, 16, 17, so the Shed dropdown will likely be restricted to those options upon interaction. Export format currently only shows PDF option.",
+      "url": "https://annadarpan.in/reporting/ShedwiseStorageloss",
+      "breadcrumb": "Reports > Storage Loss > Shed Wise Storage Loss Report",
+      "snapshot": "explore/explore_307.png"
+    },
+    "https://annadarpan.in/reporting/StoragelossDepot": {
+      "page_name": "Depot Storage Loss Report",
+      "page_type": "report",
+      "purpose": "Generate and export a report on storage losses (weight/quantity losses during storage) at the depot level for a selected month and unit.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": [
+            "May-2026"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Storage loss figures at depot level for a given month, expressed in metric tons; useful for reconciling physical stock against book stock across sheds including Shed 2, 16, and 17 at FSD Sabarmati.",
+      "notes": "No data is currently loaded in the report area — the table/content section is blank. The user must select a 'From Date' and click 'VIEW REPORT' to populate data. This is a depot-level aggregate report, so it likely covers all sheds at FSD Sabarmati, not just the three sheds assigned to this user. Export is currently limited to PDF format only. The page is scoped to the logged-in user's depot (FSD Sabarmati) and does not appear to have a depot selection filter, implying depot is derived from session context.",
+      "url": "https://annadarpan.in/reporting/StoragelossDepot",
+      "breadcrumb": "Reports > Storage Loss > Depot Storage Loss Report",
+      "snapshot": "explore/explore_308.png"
+    },
+    "https://annadarpan.in/reporting/commodityWiseStorageLoss": {
+      "page_name": "Commodity Storage Loss Report",
+      "page_type": "report",
+      "purpose": "Generate and export a report showing storage loss of food grain commodities within a specified date range, filtered by commodity, variety, crop year, and specification.",
+      "filters": [
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "Bajra",
+            "FRK Parboiled Rice",
+            "FRK Raw Rice",
+            "Jowar",
+            "Kutki",
+            "Maize",
+            "Paddy",
+            "Parboiled Rice",
+            "Ragi",
+            "Raw Rice",
+            "Wheat"
+          ]
+        },
+        {
+          "name": "Variety",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Crop Year",
+          "type": "dropdown",
+          "options": [
+            "ALL",
+            "2026-27",
+            "2025-26",
+            "2024-25",
+            "2023-24",
+            "2022-23",
+            "2021-22",
+            "2020-21",
+            "2019-20",
+            "2018-19",
+            "2017-18",
+            "2016-17",
+            "2015-16",
+            "2014-15",
+            "2013-14",
+            "2012-13",
+            "2011-12",
+            "2010-11",
+            "2009-10"
+          ]
+        },
+        {
+          "name": "Specification",
+          "type": "dropdown",
+          "options": [
+            "Loading..."
+          ]
+        },
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": [
+            "03-05-2026"
+          ]
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": [
+            "03-05-2026"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Quantified storage loss data for specific commodities (e.g. wheat, rice) stored in sheds, filterable by variety, crop year, and specification — directly relevant for monitoring grain losses in Sheds 2, 16, and 17 at FSD Sabarmati depot.",
+      "notes": "Report area is blank — all mandatory fields (Commodity, Variety, Crop Year, Specification marked with *) must be selected before clicking VIEW REPORT to load data. No table columns are visible yet as no filters have been applied. Variety dropdown appears greyed out, likely dependent on Commodity selection first.",
+      "url": "https://annadarpan.in/reporting/commodityWiseStorageLoss",
+      "breadcrumb": "Reports > Storage Loss > Commodity Storage Loss Report",
+      "snapshot": "explore/explore_309.png"
+    },
+    "https://annadarpan.in/reporting/killedStacksHistory": {
+      "page_name": "Killed Stack History Report",
+      "page_type": "report",
+      "purpose": "View historical records of stacks that have been killed (closed/exhausted) within a selected date range, filtered by shed and stack, to track stock lifecycle events at the depot.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": [
+            "Loading..."
+          ]
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "4"
+          ]
+        },
+        {
+          "name": "Stack",
+          "type": "dropdown",
+          "options": [
+            "Loading..."
+          ]
+        },
+        {
+          "name": "Date",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Historical list of killed (closed/exhausted) stacks for Sheds 2, 16, or 17 within a specified date range, including stack identity and kill date, useful for audit, reconciliation, and stock management.",
+      "notes": "No data is displayed yet — all mandatory filters (From Date, To Date, Shed, Stack, Date) must be selected before the report loads. Both dates are pre-filled to 03-05-2026. Shed and Stack dropdowns are empty and must be populated by the user. Export options include PDF. The Shed dropdown will be scoped to Sheds 2, 16, 17 for this logged-in user.",
+      "url": "https://annadarpan.in/reporting/killedStacksHistory",
+      "breadcrumb": "Reports > Storage Loss > Killed Stack History Report",
+      "snapshot": "explore/explore_310.png"
+    },
+    "https://annadarpan.in/reporting/storageLossGainAtDepot": {
+      "page_name": "Storage Loss/Gain At Depot",
+      "page_type": "report",
+      "purpose": "Generate a report showing storage loss or gain of food grain commodities at a depot for a selected month, zone, region, division, commodity, and variety.",
+      "filters": [
+        {
+          "name": "Month",
+          "type": "date",
+          "options": [
+            "May-2026"
+          ]
+        },
+        {
+          "name": "Zone",
+          "type": "dropdown",
+          "options": [
+            "WEST"
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "dropdown",
+          "options": [
+            "GUJARAT"
+          ]
+        },
+        {
+          "name": "Division",
+          "type": "dropdown",
+          "options": [
+            "SABARMATI"
+          ]
+        },
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "Bajra",
+            "FRK Parboiled Rice",
+            "FRK Raw Rice",
+            "Jowar",
+            "Kutki",
+            "Maize",
+            "Paddy",
+            "Parboiled Rice",
+            "Ragi",
+            "Raw Rice",
+            "Wheat"
+          ]
+        },
+        {
+          "name": "Variety",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "Monthly storage loss or gain figures for food grain commodities stored at FSD Sabarmati depot; useful for reconciling physical stock with book stock across sheds including Sheds 2, 16, and 17, but aggregated at depot level rather than individual shed level.",
+      "notes": "No data is currently displayed. The report requires Commodity and Variety to be selected (both marked as required with asterisk) before clicking VIEW REPORT. Zone, Region, and Division are pre-populated based on user login context (WEST / GUJARAT / SABARMATI). Export format is set to PDF by default but may have other options. The page is depot-level aggregated and does not filter by individual shed, so shed-specific granularity is not directly available here.",
+      "url": "https://annadarpan.in/reporting/storageLossGainAtDepot",
+      "breadcrumb": "Reports > Storage Loss > Storage Loss/Gain At Depot",
+      "snapshot": "explore/explore_311.png"
+    },
+    "https://annadarpan.in/reporting/shedWiseStorageLossReport": {
+      "page_name": "Shed Wise Monthly Storage Loss",
+      "page_type": "report",
+      "purpose": "Generate and export a shed-wise monthly storage loss report for a selected shed and month to track grain losses during storage operations.",
+      "filters": [
+        {
+          "name": "Month",
+          "type": "date",
+          "options": [
+            "May-2026"
+          ]
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Monthly storage loss figures (in Metric Tons) for a specific shed, enabling the Shed Incharge at FSD Sabarmati to monitor and account for grain losses in Sheds 2, 16, or 17 for any given month.",
+      "notes": "No data is currently displayed. The report requires mandatory selection of a Shed (marked with red asterisk) before data will load. The Shed dropdown appears empty/unselected. User must select one of their accessible sheds (2, 16, or 17) and click VIEW REPORT to populate the table. Month defaults to May-2026 and units default to Mtons.",
+      "url": "https://annadarpan.in/reporting/shedWiseStorageLossReport",
+      "breadcrumb": "Reports > Storage Loss > Shed Wise Monthly Storage Loss",
+      "snapshot": "explore/explore_312.png"
+    },
+    "https://annadarpan.in/reporting/statementOfStorageLossAsPerICARforRice": {
+      "page_name": "29.10 Statement - Rice",
+      "page_type": "report",
+      "purpose": "Generate the 29.10 Statement for Rice to report storage losses as per ICAR norms for a selected depot, shed, commodity variety, crop year, and type within a given month.",
+      "filters": [
+        {
+          "name": "Month",
+          "type": "date",
+          "options": [
+            "May-2026"
+          ]
+        },
+        {
+          "name": "Zone",
+          "type": "dropdown",
+          "options": [
+            "WEST"
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "dropdown",
+          "options": [
+            "GUJARAT"
+          ]
+        },
+        {
+          "name": "Division",
+          "type": "dropdown",
+          "options": [
+            "SABARMATI"
+          ]
+        },
+        {
+          "name": "Depot",
+          "type": "dropdown",
+          "options": [
+            "SABARMATI"
+          ]
+        },
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "FRK Parboiled Rice",
+            "FRK Raw Rice",
+            "Parboiled Rice",
+            "Raw Rice"
+          ]
+        },
+        {
+          "name": "Variety",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Crop Year",
+          "type": "dropdown",
+          "options": [
+            "2026-27",
+            "2025-26",
+            "2024-25",
+            "2023-24",
+            "2022-23",
+            "2021-22",
+            "2020-21",
+            "2019-20",
+            "2018-19",
+            "2017-18",
+            "2016-17",
+            "2015-16",
+            "2014-15",
+            "2013-14",
+            "2012-13",
+            "2011-12",
+            "2010-11",
+            "2009-10"
+          ]
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Type",
+          "type": "dropdown",
+          "options": [
+            "Procuring Region",
+            "Consuming Region"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Storage loss data for rice as per ICAR norms for a specific shed (e.g. Shed 2, 16, or 17) at FSD Sabarmati, covering a selected commodity variety, crop year, and storage type for the chosen month — useful for reconciling physical stock against permissible storage loss allowances.",
+      "notes": "No data is displayed yet; all mandatory filters (marked with red asterisk) — Commodity, Variety, Crop Year, Shed, and Type — must be selected before the report can be generated. Zone, Region, Division, and Depot are pre-populated based on the logged-in user's assignment. The shed incharge should select one of their assigned sheds (2, 16, or 17) from the Shed dropdown to retrieve relevant data.",
+      "url": "https://annadarpan.in/reporting/statementOfStorageLossAsPerICARforRice",
+      "breadcrumb": "Reports > Storage Loss > 29.10 Statement - Rice",
+      "snapshot": "explore/explore_313.png"
+    },
+    "https://annadarpan.in/reporting/statementOfStorageLossAsPerICARforWheat": {
+      "page_name": "29.10 Statement - Wheat",
+      "page_type": "report",
+      "purpose": "Generate the 29.10 Statement reporting storage loss of wheat as per ICAR norms for a selected depot, shed, variety, crop year, and time period.",
+      "filters": [
+        {
+          "name": "Month",
+          "type": "date",
+          "options": [
+            "May-2026"
+          ]
+        },
+        {
+          "name": "Zone",
+          "type": "dropdown",
+          "options": [
+            "WEST"
+          ]
+        },
+        {
+          "name": "Region",
+          "type": "dropdown",
+          "options": [
+            "GUJARAT"
+          ]
+        },
+        {
+          "name": "Division",
+          "type": "dropdown",
+          "options": [
+            "SABARMATI"
+          ]
+        },
+        {
+          "name": "Depot",
+          "type": "dropdown",
+          "options": [
+            "SABARMATI"
+          ]
+        },
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "Wheat"
+          ]
+        },
+        {
+          "name": "Variety",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Crop Year",
+          "type": "dropdown",
+          "options": [
+            "2026-27",
+            "2025-26",
+            "2024-25",
+            "2023-24",
+            "2022-23",
+            "2021-22",
+            "2020-21",
+            "2019-20",
+            "2018-19",
+            "2017-18",
+            "2016-17",
+            "2015-16",
+            "2014-15",
+            "2013-14",
+            "2012-13",
+            "2011-12",
+            "2010-11",
+            "2009-10"
+          ]
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Type",
+          "type": "dropdown",
+          "options": [
+            "Procuring Region",
+            "Consuming Region"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "ICAR-based permissible storage loss figures for wheat stocked in a specific shed (Shed 2, 16, or 17), broken down by commodity, variety, crop year, and storage type for the selected month — useful for reconciling actual stock losses against allowed norms.",
+      "notes": "No data is currently loaded; all mandatory fields marked with * (Commodity, Variety, Crop Year, Shed, Type) must be selected before clicking VIEW REPORT. Zone, Region, Division, and Depot are pre-populated based on user login context (FSD Sabarmati). The Shed dropdown will likely restrict options to Sheds 2, 16, and 17 per the logged-in user's access rights. Report can be exported as PDF.",
+      "url": "https://annadarpan.in/reporting/statementOfStorageLossAsPerICARforWheat",
+      "breadcrumb": "Reports > Storage Loss > 29.10 Statement - Wheat",
+      "snapshot": "explore/explore_314.png"
+    },
+    "https://annadarpan.in/reporting/weighbridgeRegister": {
+      "page_name": "Weighbridge Register",
+      "page_type": "report",
+      "purpose": "Generate and export a date-wise weighbridge register report showing vehicle weighment records for the depot.",
+      "filters": [
+        {
+          "name": "Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "Daily weighbridge transaction records (vehicle-wise gross/tare/net weights) for the depot on a selected date; useful for cross-verifying inward/outward grain quantities against shed receipts and dispatches.",
+      "notes": "Page loads with no data by default; user must select a date and click VIEW REPORT to populate the report table. Export format is pre-set to PDF but may have other options not visible. Units dropdown currently shows only 'Mtons' — other unit options (e.g. Quintals) may exist but are not confirmed visible. Report is depot-level, not shed-specific, so relevance for Shed 2/16/17 ops is indirect (useful for verifying truck weights during imports/dispatches).",
+      "url": "https://annadarpan.in/reporting/weighbridgeRegister",
+      "breadcrumb": "Reports > Weighbridge > Weighbridge Register",
+      "snapshot": "explore/explore_315.png"
+    },
+    "https://annadarpan.in/reporting/monthlyIssueStatement": {
+      "page_name": "Monthly Issue Statement",
+      "page_type": "report",
+      "purpose": "Displays a consolidated master stock issue statement for a selected month, covering all issue channels (direct issue, rail, road, ship, and others) for the Sabarmati depot.",
+      "filters": [
+        {
+          "name": "Month",
+          "type": "date",
+          "options": [
+            "May-2026"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [
+        "Sl. No.",
+        "RO Number",
+        "Commodity",
+        "Scheme",
+        "RO Party Name",
+        "Bags",
+        "Quantity",
+        "RR Details",
+        "Special No",
+        "Date of Receipt",
+        "To",
+        "Dispatch Quantity Wagon Loaded",
+        "Dispatch Quantity Gross Weight",
+        "Dispatch Quantity Bags",
+        "Dispatch Quantity Quantity",
+        "Received Bags",
+        "Received Quantity",
+        "Loss/Gain",
+        "Road Movement Details",
+        "Quantity Planned Bags",
+        "Quantity Planned Quantity",
+        "Ship Movement Details",
+        "Details"
+      ],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "low",
+      "data_provides": "Depot-level monthly stock issue summary across all movement modes (direct issue, rail, road, ship, others) including RO number, commodity (Wheat 2024-25), scheme (Priority Households), party name (DFSO Ahmedabad), bags issued (6035), and quantity (2970.397 Qtls) for May 2026; rail/road/ship sections show zero movement for the month.",
+      "notes": "This is a depot-level (Sabarmati FSD) aggregate report, not filtered by individual shed; a shed incharge cannot isolate data for Sheds 2, 16, or 17 specifically from this view. Report was generated by BHAVESH KANTILAL MAKWANA (Assistant) on 03-05-2026 at 05:48 PM. The report auto-loads after clicking VIEW REPORT with the selected month and unit; only one active issue entry exists under DETAILS OF ISSUE - ISSUE, all other movement sections (Rail, Road, Ship, Others) show zero or blank data for May 2026.",
+      "url": "https://annadarpan.in/reporting/monthlyIssueStatement",
+      "breadcrumb": "Reports > MSA > Monthly Issue Statement",
+      "snapshot": "explore/explore_316.png"
+    },
+    "https://annadarpan.in/reporting/monthlyReceiptStatement": {
+      "page_name": "Monthly Receipt Statement",
+      "page_type": "report",
+      "purpose": "Generate and view a consolidated master stock receipt report for a selected month, covering all inward receipt modes (Procurement, Mandi, Rail, Road, Ship, Others) for the depot.",
+      "filters": [
+        {
+          "name": "Month",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [
+        "Sl. No.",
+        "Agency Name",
+        "Mandi Name",
+        "RR Details",
+        "Special No",
+        "Road Movement Details",
+        "Ship Movement Details",
+        "Details",
+        "Commodity",
+        "Date of Receipt",
+        "From",
+        "Bags",
+        "Quantity",
+        "Wagon Loaded",
+        "Gross Weight",
+        "Quantity Planned - Bags",
+        "Quantity Planned - Quantity",
+        "Quantity Dispatch - Bags",
+        "Quantity Dispatch - Quantity",
+        "Quantity Received - Bags",
+        "Quantity Received - Quantity",
+        "Loss/Gain"
+      ],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "Monthly inward receipt totals for Sabarmati depot broken down by receipt mode (Procurement, Mandi, Rail, Road, Ship, Others); for May 2026 the only non-zero data is under DETAILS OF RECEIPT - OTHERS showing FRK Raw Rice Grade A 2024-25 with 1637 bags and 809.80540 Qtls received; all other receipt modes show zero or blank entries for this month.",
+      "notes": "Report is depot-level (Sabarmati), not shed-specific, so Shed 2/16/17 incharge cannot isolate data by shed from this view. Report was generated by BHAVESH KANTILAL MAKWANA (Assistant) on 03-05-2026 at 05:49 PM. Month defaults to May-2026 and Units defaults to Mtons; user must click VIEW REPORT after changing filters to reload data. Export currently limited to PDF format. Pages 1-4 are rendered inline.",
+      "url": "https://annadarpan.in/reporting/monthlyReceiptStatement",
+      "breadcrumb": "Reports > MSA > Monthly Receipt Statement",
+      "snapshot": "explore/explore_317.png"
+    },
+    "https://annadarpan.in/reporting/masterLedger": {
+      "page_name": "Master Ledger",
+      "page_type": "report",
+      "purpose": "Generate a consolidated ledger report of foodgrain stock movements filtered by commodity, variety, crop year, specification, and date range for a selected depot or shed.",
+      "filters": [
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "Bajra",
+            "FRK Parboiled Rice",
+            "FRK Raw Rice",
+            "Jowar",
+            "Kutki",
+            "Maize",
+            "Paddy",
+            "Parboiled Rice",
+            "Ragi",
+            "Raw Rice",
+            "Wheat"
+          ]
+        },
+        {
+          "name": "Variety",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Crop Year",
+          "type": "dropdown",
+          "options": [
+            "2026-27",
+            "2025-26",
+            "2024-25",
+            "2023-24",
+            "2022-23",
+            "2021-22",
+            "2020-21",
+            "2019-20",
+            "2018-19",
+            "2017-18",
+            "2016-17",
+            "2015-16",
+            "2014-15",
+            "2013-14",
+            "2012-13",
+            "2011-12",
+            "2010-11",
+            "2009-10"
+          ]
+        },
+        {
+          "name": "Specification",
+          "type": "dropdown",
+          "options": [
+            "Loading..."
+          ]
+        },
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Stock ledger entries showing opening balance, receipts, issues, and closing balance of foodgrains for sheds 2, 16, and 17 by commodity and date range, useful for daily stock reconciliation and accountability",
+      "notes": "Page requires mandatory filter selections (Commodity, Variety, Crop Year, Specification marked with asterisk) before any data loads; report area is currently blank; export formats available include at least PDF; default date for both From Date and To Date is set to 03-05-2026; shed incharge should select specific commodity and variety relevant to their sheds before viewing report",
+      "url": "https://annadarpan.in/reporting/masterLedger",
+      "breadcrumb": "Reports > MSA > Master Ledger",
+      "snapshot": "explore/explore_318.png"
+    },
+    "https://annadarpan.in/reporting/inspectionRegister": {
+      "page_name": "Inspection Register",
+      "page_type": "report",
+      "purpose": "Generate and export a register of shed inspections conducted by specified inspectors within a given date range for audit and compliance tracking.",
+      "filters": [
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "All",
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Inspected By",
+          "type": "dropdown",
+          "options": [
+            "All",
+            "TA",
+            "Quality Manager"
+          ]
+        },
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Records of inspections performed on specific sheds (e.g. Shed 2, 16, 17) including inspector details and inspection dates; useful for compliance verification, audit trails, and monitoring inspection frequency at the depot.",
+      "notes": "No data is currently displayed — report area is blank. Both 'Shed' and 'Inspected By' are required fields (marked with *) and must be selected before the report loads. Default From Date and To Date are both set to 03-05-2026. Export format is PDF by default with likely additional options. Shed dropdown will show only Sheds 2, 16, 17 for this Shed Incharge user. Data columns are unknown until VIEW REPORT is triggered.",
+      "url": "https://annadarpan.in/reporting/inspectionRegister",
+      "breadcrumb": "Reports > Quality > Inspection Register",
+      "snapshot": "explore/explore_319.png"
+    },
+    "https://annadarpan.in/reporting/DailyFumigationRegister": {
+      "page_name": "Daily Fumigation Register",
+      "page_type": "report",
+      "purpose": "Generate and view a date-range report of daily fumigation activities carried out at the depot, filterable by date and unit of measurement.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Records of fumigation operations conducted on stacks/sheds within the depot for the selected date range, enabling the shed incharge to track fumigation compliance, chemical usage, and treated stack details for Sheds 2, 16, and 17.",
+      "notes": "No data is currently displayed for the queried date range 03-05-2026 to 03-05-2026 — the system returned 'Data is not available for the given parameters', indicating either no fumigation was logged on that date or a different date range must be selected before meaningful data loads. Table column headers are not visible because the result set is empty. Report is generated by user Bhavesh Kantilal Makwana (Assistant Grade-I) at Sabarmati depot. Export is available in PDF format only.",
+      "url": "https://annadarpan.in/reporting/DailyFumigationRegister",
+      "breadcrumb": "Reports > Quality > Daily Fumigation Register",
+      "snapshot": "explore/explore_320.png"
+    },
+    "https://annadarpan.in/reporting/fumigationRegisterReport": {
+      "page_name": "Fumigation Register",
+      "page_type": "report",
+      "purpose": "Generate and export a fumigation register report for a selected shed, fumigation type, and date range to track pest control activities on stored food grain stacks.",
+      "filters": [
+        {
+          "name": "Fumigation Type",
+          "type": "dropdown",
+          "options": [
+            "Cover",
+            "Compartment"
+          ]
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "No Options Available"
+          ]
+        },
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Fumigation records for Sheds 2, 16, or 17 including fumigation type, dates, and quantities (in Metric Tons) of grain stacks fumigated within a specified date range — useful for compliance tracking and daily pest control monitoring.",
+      "notes": "Page loads with no data visible; all three mandatory fields (Fumigation Type marked *, Shed marked *, From Date marked *) must be selected before clicking VIEW REPORT to populate the report table. Default date range is set to 03-05-2026 for both From and To Date. Shed Incharge should filter by Shed 2, 16, or 17 as per their access. Export options include PDF format. Table columns are not determinable until report is generated.",
+      "url": "https://annadarpan.in/reporting/fumigationRegisterReport",
+      "breadcrumb": "Reports > Quality > Fumigation Register",
+      "snapshot": "explore/explore_321.png"
+    },
+    "https://annadarpan.in/reporting/sprayingRegister": {
+      "page_name": "Spraying Register",
+      "page_type": "report",
+      "purpose": "View and export a register of pesticide/insecticide spraying activities conducted on stacks or empty floors within a selected shed for a specified date range.",
+      "filters": [
+        {
+          "name": "Stack/Empty Floor",
+          "type": "dropdown",
+          "options": [
+            "stack",
+            "Empty Floor"
+          ]
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "ALL",
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Records of spraying operations (pesticide/fumigation) performed on specific stacks or empty floors within Sheds 2, 16, or 17, filterable by date range — useful for compliance tracking, pest control scheduling, and audit documentation.",
+      "notes": "Page currently shows no data; all three mandatory filters (Stack/Empty Floor, Shed, From Date) must be selected and VIEW REPORT clicked before any data loads. Dropdown options for Stack/Empty Floor and Shed are dynamically populated and not visible in the screenshot. The default date range is set to 03-05-2026 for both From Date and To Date. The Shed Incharge should be able to filter by Sheds 2, 16, or 17 based on their access permissions.",
+      "url": "https://annadarpan.in/reporting/sprayingRegister",
+      "breadcrumb": "Reports > Quality > Spraying Register",
+      "snapshot": "explore/explore_322.png"
+    },
+    "https://annadarpan.in/reporting/StackWiseInspectionRegister": {
+      "page_name": "Stack Wise Inspection Register",
+      "page_type": "report",
+      "purpose": "View and export a stack-wise inspection register showing quality observations, classification, pest status, and preventive treatment details for stacks within a depot for a selected date range.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [
+        "Shed",
+        "Chamber",
+        "Treatment of Chamber (DDVP / Air charging Malathion) - Type",
+        "Treatment of Chamber (DDVP / Air charging Malathion) - Date",
+        "Stack no",
+        "Commodity, Variety",
+        "Crop Year",
+        "Quantity (MT)",
+        "Last Date of Inspection",
+        "Classification",
+        "Quality observation - D",
+        "Quality observation - Di",
+        "Quality observation - W",
+        "Category",
+        "Last Preventive Treatment - Type",
+        "Last Preventive Treatment - Date",
+        "Recommended Preventive Treatment - Type",
+        "Recommended Preventive Treatment - Due",
+        "MC",
+        "Name of TA",
+        "Pest Type",
+        "Pest Count",
+        "Infestation Observed"
+      ],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "Stack-level inspection records including quantity stored, last inspection date, quality classification (Clear/Infested), moisture content (W value), pest infestation status, category grading (A/B/C), preventive treatment history and due dates, and name of Technical Assistant who conducted inspection — scoped per shed and chamber for a given date range.",
+      "notes": "Current report is filtered to 03-05-2026 for both From and To Date and shows data only for Shed 1 (not Sheds 2, 16, or 17 which the logged-in user manages); the logged-in user is BK (Bhavesh Kantilal Makwana) listed as report generator; user must select date range and click VIEW REPORT to load data; the report currently visible is not relevant to the user's assigned sheds (2, 16, 17) — shed filter does not appear to be exposed in the UI, suggesting data shown may be depot-wide or filtered server-side by access rights.",
+      "url": "https://annadarpan.in/reporting/StackWiseInspectionRegister",
+      "breadcrumb": "Reports > Quality > Stack Wise Inspection Register",
+      "snapshot": "explore/explore_323.png"
+    },
+    "https://annadarpan.in/reporting/DailySprayingRegister": {
+      "page_name": "Daily Spraying Register",
+      "page_type": "report",
+      "purpose": "View and export a daily register of pesticide/insecticide spraying activities carried out on food grain stacks within the depot for a selected date range.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Records of spraying operations (pest control/fumigation) conducted on stacks within the depot sheds for a given date range; when data is present would typically show shed/stack identifiers, spray type, quantity, date, and responsible personnel relevant to Sheds 2, 16, 17",
+      "notes": "No data is currently displayed — the report shows 'Data is not available for the given parameters' for the selected date 03-05-2026; user must select a valid date range where spraying activity was recorded and click VIEW REPORT before any tabular data loads; data_columns cannot be determined as no table has rendered; report is generated by BHAVESH KANTILAL MAKWANA (Assistant Grade-I) at FSD Sabarmati; shed-level filtering may not be explicitly visible but depot context is Sabarmati",
+      "url": "https://annadarpan.in/reporting/DailySprayingRegister",
+      "breadcrumb": "Reports > Quality > Daily Spraying Register",
+      "snapshot": "explore/explore_324.png"
+    },
+    "https://annadarpan.in/reporting/depotSpecificationReport": {
+      "page_name": "Specification Report",
+      "page_type": "report",
+      "purpose": "Generate and export a specification-wise report of food grain stock filtered by commodity, variety, marketing season, and specification parameters for depot management.",
+      "filters": [
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "Bajra",
+            "FRK Parboiled Rice",
+            "FRK Raw Rice",
+            "Jowar",
+            "Kutki",
+            "Maize",
+            "Paddy",
+            "Parboiled Rice",
+            "Ragi",
+            "Raw Rice",
+            "Wheat"
+          ]
+        },
+        {
+          "name": "Variety",
+          "type": "dropdown",
+          "options": [
+            "Loading..."
+          ]
+        },
+        {
+          "name": "Marketing Season",
+          "type": "dropdown",
+          "options": [
+            "RMS 2022-23",
+            "RMS 2024-25",
+            "KMS 2022-23",
+            "KMS 2024-25",
+            "RMS 2026-27",
+            "KMS 2025-26"
+          ]
+        },
+        {
+          "name": "Specification",
+          "type": "dropdown",
+          "options": [
+            "Loading..."
+          ]
+        },
+        {
+          "name": "Column Name",
+          "type": "dropdown",
+          "options": [
+            "Quality Parameter",
+            "Parameter Description",
+            "Moisture Max Percentage"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "Specification-wise breakdown of food grain stock (e.g. moisture content, admixture, damaged grains) for selected commodity, variety, and marketing season; useful for quality monitoring of stock held in Sheds 2, 16, 17 but not directly tied to shed-level daily ops like receipts or issues.",
+      "notes": "Page loads with an empty report area — no data is displayed until all mandatory filters (marked with red asterisk: Variety, Marketing Season, Specification) are selected and VIEW REPORT is clicked. Commodity and Column Name filters appear optional. Export formats visible include PDF (default); other formats may exist in the Export dropdown but are not visible. Shed Incharge can use this to verify quality specifications of stock in their assigned sheds but cannot filter directly by shed number on this page.",
+      "url": "https://annadarpan.in/reporting/depotSpecificationReport",
+      "breadcrumb": "Reports > Quality > Specification Report",
+      "snapshot": "explore/explore_325.png"
+    },
+    "https://annadarpan.in/reporting/QualityAnalyticsReport": {
+      "page_name": "Quality Register",
+      "page_type": "report",
+      "purpose": "View and export the Procurement Quality Register Report for a selected date range to monitor grain quality parameters at the depot.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Procurement quality data for food grains received at Sabarmati depot including quality parameters measured during procurement; useful for shed incharge to verify quality compliance of stock in Sheds 2, 16, 17",
+      "notes": "No data is currently displayed — the report shows 'Data is not available for the given parameters' for the selected date 03-05-2026; table columns cannot be determined as no data loaded; user must select a valid date range where procurement quality records exist before data renders; report is generated by Bhavesh Kantilal Makwana (Assistant Grade-I), not the shed incharge, suggesting the logged-in user may have view-only access to this report; Units dropdown appears to only show Mtons with no other visible options",
+      "url": "https://annadarpan.in/reporting/QualityAnalyticsReport",
+      "breadcrumb": "Reports > Quality > Quality Register",
+      "snapshot": "explore/explore_326.png"
+    },
+    "https://annadarpan.in/reporting/inventoryStockReport": {
+      "page_name": "Inventory Stock Report",
+      "page_type": "report",
+      "purpose": "Generate and export an inventory stock report for food grain commodities stored across sheds, filterable by commodity and column name, in specified units.",
+      "filters": [
+        {
+          "name": "Commodity",
+          "type": "dropdown",
+          "options": [
+            "All",
+            "Bajra",
+            "FRK Parboiled Rice",
+            "FRK Raw Rice",
+            "Jowar",
+            "Kutki",
+            "Maize",
+            "Paddy",
+            "Parboiled Rice",
+            "Ragi",
+            "Raw Rice",
+            "Wheat"
+          ]
+        },
+        {
+          "name": "Column Name",
+          "type": "dropdown",
+          "options": [
+            "Category",
+            "Commodity / Variety",
+            "Crop Year",
+            "Total No of Bags",
+            "Total Net Weight (Qtls.)"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Current inventory stock levels (in Metric Tons or other units) for selected commodities across storage locations; useful for Shed Incharge at Sheds 2, 16, 17 to verify stock-on-hand, reconcile physical stock, and prepare reports for supervisors or audits.",
+      "notes": "Page loads with an empty report area — no data is displayed until the user selects a Commodity and optionally a Column Name, then clicks VIEW REPORT. Dropdown options for Commodity and Column Name are not visible in the screenshot (likely populated dynamically from server). Export format currently defaults to PDF. Shed Incharge should filter by relevant commodity to see stock specific to FSD Sabarmati depot sheds.",
+      "url": "https://annadarpan.in/reporting/inventoryStockReport",
+      "breadcrumb": "Reports > Quality > Inventory Stock Report",
+      "snapshot": "explore/explore_327.png"
+    },
+    "https://annadarpan.in/reporting/rejectionRegisterReport": {
+      "page_name": "Rejection Register",
+      "page_type": "report",
+      "purpose": "View and export a register of rejected food grain consignments at the depot for a specified date range.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "Records of grain consignments rejected at Sabarmati depot within the selected date range, including rejection details relevant to shed-level intake quality control; no data available for the queried date 03-05-2026.",
+      "notes": "No data is currently displayed — the report shows 'Data is not available for the given parameters' for the default date range of 03-05-2026 to 03-05-2026. Table columns cannot be determined as no records are loaded. User must select a valid date range where rejections occurred and click VIEW REPORT to populate data. Report generated by BHAVESH KANTILAL MAKWANA (Assistant Grade-I) at 05:53 PM on 03-05-2026. This report is depot-wide (Sabarmati), not filtered by individual shed, so shed-specific relevance depends on whether rejections were associated with Sheds 2, 16, or 17.",
+      "url": "https://annadarpan.in/reporting/rejectionRegisterReport",
+      "breadcrumb": "Reports > Quality > Rejection Register",
+      "snapshot": "explore/explore_328.png"
+    },
+    "https://annadarpan.in/reporting/wagonwiseQualityReports": {
+      "page_name": "Wagon Wise Quality Report",
+      "page_type": "report",
+      "purpose": "Generate and export a wagon-wise quality report for grain receipts at a depot within a specified date range.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "Quality parameters recorded wagon-wise for grain consignments received at Sabarmati depot; useful to verify quality of stock entering sheds during rail-based imports, but data is date-range dependent and none was available for the queried date 03-05-2026.",
+      "notes": "Report currently shows 'Data is not available for the given parameters' for the selected date 03-05-2026; user must select a valid date range where wagon receipts with quality data exist before any table columns or rows are rendered. No table columns are visible in this state. Report is generated by Bhavesh Kantilal Makwana (Assistant Grade-I), not the logged-in Shed Incharge, suggesting this may be a shared reporting module rather than shed-specific. Shed incharge role has low direct data-entry relevance here but can use it to audit quality of wagons unloaded into Sheds 2, 16, 17.",
+      "url": "https://annadarpan.in/reporting/wagonwiseQualityReports",
+      "breadcrumb": "Reports > Quality > Wagon Wise Quality Register",
+      "snapshot": "explore/explore_329.png"
+    },
+    "https://annadarpan.in/reporting/masterRiceAnalysisResult": {
+      "page_name": "Master Analysis Register (Rice)",
+      "page_type": "report",
+      "purpose": "Generate and view the Master Analysis Register for Rice stock, summarizing receipt, issue, and balance movements over a selected date range at the depot level.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "When data is available, provides a consolidated analysis of Rice stock movements (opening balance, receipts, issues, closing balance) for the depot (Sabarmati) over the selected date range; useful for shed incharge to verify rice stock position across sheds including Sheds 2, 16, 17.",
+      "notes": "Page currently shows 'Data is not available for the given parameters' because the selected date range (03-05-2026 to 03-05-2026) has no recorded Rice transactions. Report is depot-wide (Sabarmati), not filtered by individual shed. Export format is PDF. Report is generated by BHAVESH KANTILAL MAKWANA (Assistant Grade-I). User must select a valid date range with existing data and click VIEW REPORT before any tabular data loads. Data columns are unknown as no data rendered.",
+      "url": "https://annadarpan.in/reporting/masterRiceAnalysisResult",
+      "breadcrumb": "Reports > Quality > Master Analysis Register (Rice)",
+      "snapshot": "explore/explore_330.png"
+    },
+    "https://annadarpan.in/reporting/tawiseRiceAnalysisRegister": {
+      "page_name": "TA Wise Analysis Register (Rice)",
+      "page_type": "report",
+      "purpose": "Generate a TA (Taluka/Territory Agent) wise analysis register for Rice stock, showing receipt, issue, and balance data across a selected date range for a specified TA.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "TA",
+          "type": "dropdown",
+          "options": [
+            "Loading..."
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "low",
+      "data_provides": "TA-wise analysis of Rice stock movements (receipts, issues, balances) for a selected TA and date range; not directly tied to individual shed-level operations but may reflect outflows from depot sheds to TA allocations.",
+      "notes": "Page currently shows no data — report area is blank because the mandatory 'TA' dropdown (marked with red asterisk) has not been selected yet; user must select From Date, To Date, and a TA before clicking VIEW REPORT to populate results. Default dates are set to 03-05-2026. Export format is pre-set to PDF but likely has other options. This report is more relevant to depot-level or distribution officers than a Shed Incharge managing Sheds 2, 16, 17.",
+      "url": "https://annadarpan.in/reporting/tawiseRiceAnalysisRegister",
+      "breadcrumb": "Reports > Quality > TA Wise Analysis Register (Rice)",
+      "snapshot": "explore/explore_331.png"
+    },
+    "https://annadarpan.in/reporting/procurementMoistureReport": {
+      "page_name": "Procurement Moisture Report",
+      "page_type": "report",
+      "purpose": "View and export moisture content data recorded during grain procurement at the depot for a specified date range.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Moisture percentage readings recorded at the time of procurement (grain intake) for the Sabarmati depot; useful for verifying quality compliance of stock received into sheds during the selected date range.",
+      "notes": "No data is currently displayed — the report shows 'Data is not available for the given parameters' for the default date 03-05-2026, meaning either no procurement moisture entries exist for that date or the date range needs adjustment. Table column headers are not visible due to empty result set. Report is generated by BHAVESH KANTILAL MAKWANA (Assistant Grade-I), suggesting the logged-in shed incharge role may have read-only access to this report. Data only loads after clicking VIEW REPORT with valid date range containing procurement records.",
+      "url": "https://annadarpan.in/reporting/procurementMoistureReport",
+      "breadcrumb": "Reports > Quality > Procurement Moisture Report",
+      "snapshot": "explore/explore_332.png"
+    },
+    "https://annadarpan.in/reporting/shedWiseDisposalReport": {
+      "page_name": "Shed Wise Disposal Report",
+      "page_type": "report",
+      "purpose": "Generate and export a shed-wise disposal report for a selected shed and date to track grain disposal activity at FSD Sabarmati depot.",
+      "filters": [
+        {
+          "name": "Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Shed",
+          "type": "dropdown",
+          "options": [
+            "All",
+            "RailSiding Storage",
+            "RailHead Storage",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "24",
+            "22",
+            "23",
+            "25",
+            "CAP Storage"
+          ]
+        },
+        {
+          "name": "Units",
+          "type": "dropdown",
+          "options": [
+            "Mtons",
+            "Qtls",
+            "Kgs"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Disposal details (issues/outflows) for a specific shed on a given date, useful for reconciling daily grain movement and stock reduction at Sheds 2, 16, or 17",
+      "notes": "Report area is blank — no data loads until both Date and Shed (mandatory, marked with *) are selected and VIEW REPORT is clicked. Current date defaults to 03-05-2026. Shed dropdown has no pre-selected value. Shed Incharge should select from their accessible sheds (2, 16, 17). Export format defaults to PDF but may have additional options not yet visible.",
+      "url": "https://annadarpan.in/reporting/shedWiseDisposalReport",
+      "breadcrumb": "Reports > Quality > Shed Wise Disposal Report",
+      "snapshot": "explore/explore_333.png"
+    },
+    "https://annadarpan.in/reporting/jointSampleRegisterOfStockIssued": {
+      "page_name": "Joint Sample Register Of Stock Issued",
+      "page_type": "report",
+      "purpose": "Generates a joint sample register of food grain stock issued under various GOI schemes for a selected date range at a depot.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [
+        "Date",
+        "Name of PDS Nominees",
+        "R.O & Scheme",
+        "Commodity",
+        "Shed No. / Stack No.",
+        "No of Bags",
+        "Crop Year",
+        "Category",
+        "Name of M(QC) / TA"
+      ],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "medium",
+      "data_provides": "Details of wheat stock issued from specific sheds and stacks (Shed 4 Stack 4A09 and Shed 10 Stack 10A04) on a given date, including PDS nominee names, number of bags, crop year, category, and quality/technical assistant names — currently showing data for sheds outside the user's assigned sheds (2, 16, 17), but the report is depot-wide for Sabarmati and could show entries relevant to Sheds 2/16/17 if stock was issued from those sheds on the selected date.",
+      "notes": "Report is depot-scoped (Sabarmati) and not filtered by individual shed incharge access — user can view data for all sheds at the depot, not just Sheds 2/16/17. Data loads only after selecting date range and clicking VIEW REPORT. Current report date is 03-05-2026; the two visible records reference Shed 4 and Shed 10 which are outside the logged-in user's assigned sheds. Report generated by BHAVESH KANTILAL MAKWANA (Assistant role), not the current user's shed incharge role.",
+      "url": "https://annadarpan.in/reporting/jointSampleRegisterOfStockIssued",
+      "breadcrumb": "Reports > Quality > Joint Sample Register Of Stock Issued Under Various GOI Schemes",
+      "snapshot": "explore/explore_334.png"
+    },
+    "https://annadarpan.in/reporting/appealRegister": {
+      "page_name": "Appeal Register",
+      "page_type": "report",
+      "purpose": "Generate and view the Appeal Register report for a selected date range at the Sabarmati depot, listing appeal-related entries for grievance or priority allotment disputes.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "low",
+      "data_provides": "No data currently available for the selected date range (03-05-2026 to 03-05-2026); when data exists, this report would list appeal register entries at depot level (Sabarmati), not specific to individual sheds 2, 16, or 17.",
+      "notes": "Report shows 'Data is not available for the given parameters' for the selected date, meaning no appeal records exist for that date. Data columns are unknown as no records loaded. Report is depot-level (Sabarmati), not shed-specific, making it of limited direct relevance to a Shed Incharge. Generated by Bhavesh Kantilal Makwana, Assistant Grade-I. Default date range auto-sets to current date (03-05-2026). User must select a valid date range and click VIEW REPORT before any data loads.",
+      "url": "https://annadarpan.in/reporting/appealRegister",
+      "breadcrumb": "Reports > Quality > Appeal Register",
+      "snapshot": "explore/explore_335.png"
+    },
+    "https://annadarpan.in/reporting/testCheckReport": {
+      "page_name": "25% Test Check Report",
+      "page_type": "report",
+      "purpose": "Generate and view the 25% test check report for physical verification of food grain stocks at the depot within a specified date range.",
+      "filters": [
+        {
+          "name": "From Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "To Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Records of 25% random physical test checks conducted on food grain stacks/sheds within the selected date range, useful for verifying stock integrity and compliance in Sheds 2, 16, 17 at FSD Sabarmati",
+      "notes": "No data is currently displayed for the selected date range 03-05-2026 to 03-05-2026; message shown is 'Data is not available for the given parameters'. Report is generated by Bhavesh Kantilal Makwana (Assistant Grade-I) on 03-05-2026 at 05:55 PM. User must select a valid date range where test check entries exist and click VIEW REPORT before any tabular data loads. Data columns cannot be determined from this screenshot as no records are returned.",
+      "url": "https://annadarpan.in/reporting/testCheckReport",
+      "breadcrumb": "Reports > Quality > 25% Test Check Report",
+      "snapshot": "explore/explore_336.png"
+    },
+    "https://annadarpan.in/reporting/gangLabourList": {
+      "page_name": "Gang Wise Labour List",
+      "page_type": "report",
+      "purpose": "View and export a gang-wise list of labourers assigned to a specific toll/gang for labour management and attendance tracking at the depot.",
+      "filters": [
+        {
+          "name": "toll",
+          "type": "dropdown",
+          "options": [
+            "All"
+          ]
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Once a toll/gang is selected, this page would provide the list of labourers assigned to that gang, useful for verifying labour deployment, headcount, and gang composition for loading/unloading operations in Sheds 2, 16, and 17.",
+      "notes": "Page currently shows no data — a 'toll' (gang/contractor unit) must be selected from the dropdown before any report loads. The toll dropdown appears empty or unpopulated in this screenshot, suggesting either options load dynamically or none are yet selected. Export format is set to PDF by default but may support other formats via dropdown. Data columns are unknown as no report has been generated yet.",
+      "url": "https://annadarpan.in/reporting/gangLabourList",
+      "breadcrumb": "Reports > Labour > Gang Wise Labour List",
+      "snapshot": "explore/explore_337.png"
+    },
+    "https://annadarpan.in/reporting/labourAttendanceRegister": {
+      "page_name": "Labour Attendance Register",
+      "page_type": "report",
+      "purpose": "View and export monthly labour attendance records for gang or ancillary labour at a depot, filtered by labour type and gang.",
+      "filters": [
+        {
+          "name": "Month",
+          "type": "date",
+          "options": [
+            "May-2026"
+          ]
+        },
+        {
+          "name": "Labour Type",
+          "type": "dropdown",
+          "options": [
+            "DEPARTMENTAL",
+            "DPS",
+            "NWNP"
+          ]
+        },
+        {
+          "name": "Role Type",
+          "type": "checkbox",
+          "options": [
+            "Gang",
+            "Ancillary"
+          ]
+        },
+        {
+          "name": "Gang",
+          "type": "dropdown",
+          "options": []
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Monthly attendance records of labourers (gang/ancillary) assigned to depot operations, which a Shed Incharge can use to verify workforce availability and attendance for Sheds 2, 16, and 17.",
+      "notes": "Page shows no data yet — all mandatory filters (Labour Type, Role Type, Gang) must be selected before the report loads. Labour Type and Gang dropdowns appear empty/unselected. The report area is completely blank, confirming data loads only after filter submission via VIEW REPORT. Export format is selectable (PDF shown as default).",
+      "url": "https://annadarpan.in/reporting/labourAttendanceRegister",
+      "breadcrumb": "Reports > Labour > Labour Attendence Register",
+      "snapshot": "explore/explore_338.png"
+    },
+    "https://annadarpan.in/reporting/workDoneRegister": {
+      "page_name": "Work Done Register",
+      "page_type": "report",
+      "purpose": "View and export a daily work done register summarizing labour or operational activities performed at the depot for a selected date.",
+      "filters": [
+        {
+          "name": "Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Daily work activity records for the depot (Sabarmati) on a selected date, likely covering loading/unloading/labour work done across sheds; when data is available it would show work entries relevant to Sheds 2, 16, 17 managed by the logged-in shed incharge.",
+      "notes": "Page currently shows 'Data is not available for the given parameters' for date 03-05-2026, meaning either no work was recorded for that date or the date is in the future (03-May-2026). Report is generated by Bhavesh Kantilal Makwana (Assistant Grade-I). No table columns are visible because no data loaded. Export format is PDF (dropdown may support other formats). User must select a valid date with existing records and click VIEW REPORT before any data appears. The report is depot-level (Sabarmati) and not filtered by individual shed, so shed incharge sees all depot work done.",
+      "url": "https://annadarpan.in/reporting/workDoneRegister",
+      "breadcrumb": "Reports > Labour > Work Done Register",
+      "snapshot": "explore/explore_339.png"
+    },
+    "https://annadarpan.in/reporting/workSlip": {
+      "page_name": "Ancillary Labour Work Slip",
+      "page_type": "report",
+      "purpose": "Generate and export a work slip report for ancillary (casual/contract) labour engaged at the depot for a selected date.",
+      "filters": [
+        {
+          "name": "Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Daily ancillary labour work slip details for the selected date — likely includes labour names, work assigned, quantity handled, wages, and shed/stack allocation relevant to Sheds 2, 16, 17 operations.",
+      "notes": "Page shows no data yet; user must select a date and click VIEW REPORT to load data. Default date pre-filled is 03-05-2026. Export format dropdown is visible with PDF selected as default option. Report area is blank pending filter submission. This report is operationally relevant for a Shed Incharge to track daily casual labour deployment and work output across assigned sheds.",
+      "url": "https://annadarpan.in/reporting/workSlip",
+      "breadcrumb": "Reports > Labour > Ancillary Labour Work Slip",
+      "snapshot": "explore/explore_340.png"
+    },
+    "https://annadarpan.in/reporting/labourCategoryGangWiseWorkSlip": {
+      "page_name": "Labour Category and Gang Wise Work Slip",
+      "page_type": "report",
+      "purpose": "Generate and export a work slip report showing labour allocation by category and gang for a selected date, labour type, and gang at a depot.",
+      "filters": [
+        {
+          "name": "Date",
+          "type": "date",
+          "options": []
+        },
+        {
+          "name": "Labour Type",
+          "type": "dropdown",
+          "options": [
+            "DEPARTMENTAL",
+            "DPS",
+            "NWNP",
+            "CONTRACTUAL"
+          ]
+        },
+        {
+          "name": "Gang",
+          "type": "dropdown",
+          "options": [
+            "Loading..."
+          ]
+        },
+        {
+          "name": "Depot",
+          "type": "text",
+          "options": []
+        },
+        {
+          "name": "Division",
+          "type": "text",
+          "options": []
+        },
+        {
+          "name": "FAP Code",
+          "type": "text",
+          "options": []
+        },
+        {
+          "name": "Export",
+          "type": "dropdown",
+          "options": [
+            "XLS",
+            "Document (.doc)",
+            "PDF"
+          ]
+        }
+      ],
+      "data_columns": [],
+      "actions": [
+        "VIEW REPORT",
+        "PRINT",
+        "EXPORT REPORT"
+      ],
+      "shed_relevance": "high",
+      "data_provides": "Daily work slip detailing which labour gangs (by category and gang number) are assigned to work on a given date, useful for tracking labour deployment across sheds at FSD Sabarmati depot.",
+      "notes": "Page loads with no data displayed; user must select at minimum Date, Labour Type, and Gang (all marked required with *) before clicking VIEW REPORT to populate the report. Depot, Division, and FAP Code appear to be auto-populated or read-only context fields. Export formats available include PDF. As a Shed Incharge for Sheds 2, 16, 17, this report is directly relevant for verifying and documenting daily gang-wise labour assignments to those sheds.",
+      "url": "https://annadarpan.in/reporting/labourCategoryGangWiseWorkSlip",
+      "breadcrumb": "Reports > Labour > Labour Category and Gang Wise Work Slip",
+      "snapshot": "explore/explore_341.png"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "region": "Chhattisgarh",
+  "scraped_at": "2026-05-03T09:44:05.047000",
+  "total_warehouses": 1,
+  "warehouses": [
+    {
+      "name": "SABARMATI",
+      "location": "Unknown",
+      "capacity": 0.0,
+      "stock": {
+        "wheat": 50071.7141,
+        "rice": 46146.262607,
+        "coarse_grains": 0.0,
+        "pulses": 0.0,
+        "sugar": 0.0
+      },
+      "scraped_at": "2026-05-03T09:44:05.047000"
+    }
+  ]
+}
